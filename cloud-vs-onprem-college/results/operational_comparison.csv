@@ -1,0 +1,7 @@
+Characteristic,Cloud,On-Premises
+Availability (%),99.95,99.5
+Downtime per year (hours),4.4,43.8
+Time to add capacity,Minutes,4-8 weeks (procurement)
+Can scale down?,Yes (pay less),No (hardware already bought)
+Data control,Shared with provider,Full control
+"Typical access latency (ms, median)",45,8

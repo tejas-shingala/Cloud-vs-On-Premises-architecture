@@ -1,0 +1,16 @@
+Test Case,Input,Expected Output,Actual Output,Status
+Year-1 students,start=5000,5000,5000,Pass
+Year-5 students (10% growth),round(5000 * 1.1^4),7321,7321,Pass
+Year-1 storage (GB),5000 students x 0.6 GB,3000.0,3000.0,Pass
+Storage never decreases,5-year projection,True,True,Pass
+Zero growth keeps students constant,growth=0%,1,1,Pass
+All cloud cost items positive,5-year cloud table,True,True,Pass
+On-prem servers needed,ceil(7321/3000)+1,4,4,Pass
+On-prem capex positive,peak demand sizing,True,True,Pass
+Cumulative costs only increase,cloud & on-prem,True,True,Pass
+Doubling cloud prices raises cloud total,multiplier 1.0 vs 2.0,True,True,Pass
+Cloud price change does not change on-prem,multiplier 1.0 vs 2.0,True,True,Pass
+students.csv row count,generate 5000,5000,5000,Pass
+Student IDs unique,students.csv,True,True,Pass
+Attendance values only P/A,attendance.csv,"['A', 'P']","['A', 'P']",Pass
+Exam scores within 0-100,exams.csv,True,True,Pass

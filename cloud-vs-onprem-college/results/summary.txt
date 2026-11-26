@@ -1,0 +1,38 @@
+================================================================
+RESULT SUMMARY  (all amounts in INR; see config.py for assumptions)
+================================================================
+Students: 5000 (year 1) -> 7321 (year 5)
+Storage needed by year 5: 18.32 TB
+On-prem up-front hardware (capex): Rs 49.9 lakh  (4 servers, 22.0 TB)
+
+ year  cloud_cost  onprem_cash_cost  onprem_amortized_cost
+    1   1957620.0         7137837.0              3146603.0
+    2   2161662.0         2208795.0              3206603.0
+    3   2463808.0         2271795.0              3269603.0
+    4   2707474.0         2337945.0              3335753.0
+    5   2973932.0         2407402.0              3405211.0
+
+5-year TOTAL  Cloud: Rs 122.6 lakh | On-Premises: Rs 163.6 lakh
+Cheaper over 5 years: Cloud (by Rs 41.0 lakh)
+Break-even year (on-prem becomes cheaper than cloud): not within horizon
+
+Simulated latency:
+             mean_ms  p95_ms  p99_ms
+Cloud           50.6   101.7   141.7
+On-Premises      8.7    15.4    20.1
+
+Operational comparison:
+                     Characteristic                Cloud                  On-Premises
+                   Availability (%)                99.95                         99.5
+          Downtime per year (hours)                  4.4                         43.8
+               Time to add capacity              Minutes      4-8 weeks (procurement)
+                    Can scale down?       Yes (pay less) No (hardware already bought)
+                       Data control Shared with provider                 Full control
+Typical access latency (ms, median)                   45                            8
+
+RECOMMENDATION
+- On pure cost, Cloud is cheaper over 5 years under the stated assumptions.
+- Cloud wins on scalability, availability and no up-front investment;
+  on-premises wins on low latency and full data control.
+- Practical choice: keep sensitive records (student identity, marks) on-premises
+  and put e-learning content, backups and peak workloads in the cloud (hybrid).

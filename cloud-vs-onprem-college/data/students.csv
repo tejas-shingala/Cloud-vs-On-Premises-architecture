@@ -1,0 +1,5001 @@
+student_id,department,semester,admission_year
+STU00001,Computer Science,2,2023
+STU00002,Science,1,2023
+STU00003,Management,6,2024
+STU00004,Commerce,6,2025
+STU00005,Commerce,7,2023
+STU00006,Arts,8,2025
+STU00007,Computer Science,4,2025
+STU00008,Science,7,2022
+STU00009,Information Technology,6,2026
+STU00010,Computer Science,3,2022
+STU00011,Management,7,2025
+STU00012,Arts,1,2024
+STU00013,Science,5,2025
+STU00014,Science,8,2025
+STU00015,Science,6,2025
+STU00016,Science,8,2025
+STU00017,Management,1,2026
+STU00018,Computer Science,5,2025
+STU00019,Arts,7,2026
+STU00020,Commerce,6,2024
+STU00021,Management,8,2023
+STU00022,Commerce,4,2023
+STU00023,Information Technology,6,2025
+STU00024,Arts,4,2024
+STU00025,Science,7,2022
+STU00026,Management,1,2023
+STU00027,Commerce,3,2026
+STU00028,Science,1,2025
+STU00029,Management,6,2025
+STU00030,Commerce,2,2022
+STU00031,Commerce,3,2022
+STU00032,Information Technology,7,2023
+STU00033,Computer Science,3,2026
+STU00034,Management,2,2024
+STU00035,Arts,1,2025
+STU00036,Computer Science,2,2024
+STU00037,Arts,8,2024
+STU00038,Science,5,2025
+STU00039,Information Technology,8,2026
+STU00040,Management,2,2024
+STU00041,Computer Science,3,2024
+STU00042,Science,2,2026
+STU00043,Science,4,2023
+STU00044,Commerce,5,2026
+STU00045,Computer Science,7,2024
+STU00046,Arts,3,2026
+STU00047,Commerce,7,2024
+STU00048,Arts,6,2025
+STU00049,Science,3,2023
+STU00050,Science,8,2025
+STU00051,Science,4,2023
+STU00052,Information Technology,2,2025
+STU00053,Commerce,8,2025
+STU00054,Commerce,8,2024
+STU00055,Commerce,1,2024
+STU00056,Computer Science,8,2023
+STU00057,Management,8,2025
+STU00058,Computer Science,7,2024
+STU00059,Science,3,2024
+STU00060,Science,6,2022
+STU00061,Arts,5,2022
+STU00062,Science,5,2022
+STU00063,Commerce,5,2026
+STU00064,Arts,6,2026
+STU00065,Commerce,5,2022
+STU00066,Information Technology,6,2022
+STU00067,Arts,5,2025
+STU00068,Commerce,1,2024
+STU00069,Computer Science,1,2023
+STU00070,Commerce,8,2025
+STU00071,Science,8,2023
+STU00072,Information Technology,5,2022
+STU00073,Commerce,2,2023
+STU00074,Computer Science,7,2026
+STU00075,Science,2,2025
+STU00076,Commerce,4,2022
+STU00077,Information Technology,3,2024
+STU00078,Information Technology,1,2026
+STU00079,Management,7,2026
+STU00080,Science,5,2025
+STU00081,Arts,3,2022
+STU00082,Commerce,5,2023
+STU00083,Computer Science,1,2023
+STU00084,Science,4,2022
+STU00085,Management,5,2022
+STU00086,Science,3,2023
+STU00087,Computer Science,7,2024
+STU00088,Information Technology,2,2023
+STU00089,Science,2,2024
+STU00090,Science,5,2023
+STU00091,Commerce,8,2022
+STU00092,Science,4,2026
+STU00093,Arts,1,2024
+STU00094,Commerce,8,2023
+STU00095,Arts,4,2026
+STU00096,Information Technology,2,2026
+STU00097,Information Technology,5,2026
+STU00098,Science,3,2022
+STU00099,Management,8,2025
+STU00100,Computer Science,3,2026
+STU00101,Science,5,2026
+STU00102,Information Technology,5,2023
+STU00103,Science,2,2026
+STU00104,Computer Science,4,2024
+STU00105,Science,1,2024
+STU00106,Science,6,2024
+STU00107,Science,7,2025
+STU00108,Management,8,2022
+STU00109,Commerce,3,2024
+STU00110,Science,3,2026
+STU00111,Information Technology,5,2024
+STU00112,Science,6,2023
+STU00113,Management,8,2022
+STU00114,Commerce,1,2024
+STU00115,Management,2,2025
+STU00116,Management,3,2024
+STU00117,Computer Science,3,2026
+STU00118,Computer Science,4,2025
+STU00119,Information Technology,7,2024
+STU00120,Computer Science,1,2022
+STU00121,Commerce,7,2024
+STU00122,Science,5,2022
+STU00123,Management,5,2025
+STU00124,Commerce,6,2022
+STU00125,Arts,1,2026
+STU00126,Management,6,2023
+STU00127,Computer Science,2,2024
+STU00128,Science,5,2022
+STU00129,Management,6,2023
+STU00130,Management,5,2026
+STU00131,Management,3,2023
+STU00132,Management,4,2024
+STU00133,Computer Science,4,2026
+STU00134,Management,1,2025
+STU00135,Science,6,2022
+STU00136,Information Technology,1,2023
+STU00137,Management,4,2023
+STU00138,Computer Science,6,2023
+STU00139,Commerce,1,2023
+STU00140,Commerce,8,2024
+STU00141,Arts,4,2023
+STU00142,Information Technology,1,2023
+STU00143,Information Technology,6,2024
+STU00144,Commerce,5,2023
+STU00145,Arts,6,2023
+STU00146,Arts,7,2024
+STU00147,Computer Science,4,2026
+STU00148,Information Technology,7,2024
+STU00149,Science,3,2024
+STU00150,Computer Science,5,2026
+STU00151,Arts,2,2025
+STU00152,Information Technology,5,2023
+STU00153,Arts,3,2023
+STU00154,Information Technology,6,2024
+STU00155,Commerce,7,2024
+STU00156,Management,7,2022
+STU00157,Computer Science,8,2022
+STU00158,Management,1,2023
+STU00159,Management,2,2026
+STU00160,Science,8,2025
+STU00161,Arts,4,2026
+STU00162,Management,1,2022
+STU00163,Commerce,3,2024
+STU00164,Commerce,7,2024
+STU00165,Commerce,3,2024
+STU00166,Science,1,2024
+STU00167,Information Technology,6,2023
+STU00168,Information Technology,2,2022
+STU00169,Commerce,3,2026
+STU00170,Computer Science,1,2026
+STU00171,Computer Science,5,2022
+STU00172,Computer Science,4,2024
+STU00173,Science,7,2024
+STU00174,Science,3,2025
+STU00175,Science,2,2026
+STU00176,Commerce,2,2024
+STU00177,Science,2,2025
+STU00178,Computer Science,4,2026
+STU00179,Arts,1,2026
+STU00180,Management,4,2023
+STU00181,Arts,7,2026
+STU00182,Computer Science,7,2024
+STU00183,Commerce,6,2022
+STU00184,Science,8,2025
+STU00185,Commerce,7,2026
+STU00186,Commerce,6,2023
+STU00187,Computer Science,7,2024
+STU00188,Commerce,1,2023
+STU00189,Information Technology,7,2022
+STU00190,Information Technology,3,2026
+STU00191,Science,6,2022
+STU00192,Management,8,2024
+STU00193,Management,4,2022
+STU00194,Commerce,1,2025
+STU00195,Arts,3,2026
+STU00196,Computer Science,4,2025
+STU00197,Commerce,8,2025
+STU00198,Computer Science,8,2026
+STU00199,Commerce,5,2026
+STU00200,Arts,8,2026
+STU00201,Commerce,4,2023
+STU00202,Arts,4,2024
+STU00203,Commerce,7,2026
+STU00204,Science,6,2023
+STU00205,Commerce,5,2025
+STU00206,Information Technology,4,2022
+STU00207,Science,6,2026
+STU00208,Arts,7,2025
+STU00209,Information Technology,4,2025
+STU00210,Science,1,2026
+STU00211,Information Technology,1,2023
+STU00212,Science,2,2024
+STU00213,Science,4,2026
+STU00214,Commerce,5,2022
+STU00215,Science,7,2026
+STU00216,Information Technology,2,2023
+STU00217,Computer Science,7,2024
+STU00218,Computer Science,6,2024
+STU00219,Commerce,1,2025
+STU00220,Arts,3,2026
+STU00221,Computer Science,3,2023
+STU00222,Commerce,8,2022
+STU00223,Science,8,2024
+STU00224,Information Technology,7,2025
+STU00225,Science,5,2025
+STU00226,Information Technology,4,2025
+STU00227,Science,3,2023
+STU00228,Management,7,2026
+STU00229,Management,1,2022
+STU00230,Information Technology,3,2022
+STU00231,Commerce,2,2022
+STU00232,Arts,4,2026
+STU00233,Computer Science,3,2022
+STU00234,Science,2,2025
+STU00235,Commerce,4,2026
+STU00236,Science,7,2025
+STU00237,Management,5,2026
+STU00238,Commerce,7,2022
+STU00239,Information Technology,8,2024
+STU00240,Management,8,2024
+STU00241,Computer Science,3,2025
+STU00242,Management,8,2025
+STU00243,Computer Science,8,2024
+STU00244,Management,8,2023
+STU00245,Management,3,2022
+STU00246,Computer Science,2,2024
+STU00247,Science,5,2023
+STU00248,Commerce,8,2024
+STU00249,Science,8,2025
+STU00250,Computer Science,5,2024
+STU00251,Information Technology,2,2024
+STU00252,Commerce,4,2022
+STU00253,Information Technology,6,2025
+STU00254,Information Technology,5,2024
+STU00255,Management,3,2022
+STU00256,Computer Science,3,2023
+STU00257,Science,1,2025
+STU00258,Computer Science,3,2026
+STU00259,Information Technology,6,2024
+STU00260,Management,2,2026
+STU00261,Science,8,2022
+STU00262,Information Technology,1,2023
+STU00263,Information Technology,5,2026
+STU00264,Arts,4,2022
+STU00265,Arts,7,2025
+STU00266,Management,8,2023
+STU00267,Commerce,5,2023
+STU00268,Commerce,6,2024
+STU00269,Management,6,2023
+STU00270,Management,5,2026
+STU00271,Information Technology,2,2026
+STU00272,Computer Science,4,2024
+STU00273,Computer Science,2,2024
+STU00274,Arts,4,2022
+STU00275,Commerce,5,2023
+STU00276,Commerce,2,2022
+STU00277,Commerce,2,2026
+STU00278,Science,7,2023
+STU00279,Computer Science,4,2023
+STU00280,Computer Science,2,2026
+STU00281,Information Technology,6,2025
+STU00282,Commerce,6,2025
+STU00283,Science,7,2022
+STU00284,Commerce,7,2024
+STU00285,Commerce,8,2024
+STU00286,Arts,5,2023
+STU00287,Computer Science,3,2025
+STU00288,Management,7,2026
+STU00289,Management,3,2023
+STU00290,Commerce,3,2023
+STU00291,Science,7,2023
+STU00292,Information Technology,8,2026
+STU00293,Arts,3,2022
+STU00294,Information Technology,6,2026
+STU00295,Management,8,2025
+STU00296,Management,7,2024
+STU00297,Arts,1,2024
+STU00298,Commerce,6,2026
+STU00299,Information Technology,2,2025
+STU00300,Computer Science,7,2023
+STU00301,Commerce,1,2022
+STU00302,Science,8,2025
+STU00303,Computer Science,2,2022
+STU00304,Arts,4,2022
+STU00305,Management,2,2026
+STU00306,Computer Science,7,2024
+STU00307,Information Technology,4,2025
+STU00308,Management,6,2023
+STU00309,Information Technology,1,2022
+STU00310,Computer Science,4,2022
+STU00311,Management,8,2023
+STU00312,Science,8,2022
+STU00313,Computer Science,2,2024
+STU00314,Information Technology,4,2023
+STU00315,Information Technology,4,2024
+STU00316,Management,5,2024
+STU00317,Science,5,2023
+STU00318,Science,1,2024
+STU00319,Arts,7,2022
+STU00320,Science,2,2023
+STU00321,Information Technology,3,2026
+STU00322,Computer Science,7,2026
+STU00323,Management,6,2024
+STU00324,Arts,4,2026
+STU00325,Arts,8,2024
+STU00326,Information Technology,4,2022
+STU00327,Information Technology,5,2026
+STU00328,Computer Science,2,2024
+STU00329,Computer Science,2,2025
+STU00330,Management,4,2025
+STU00331,Management,5,2023
+STU00332,Commerce,7,2025
+STU00333,Information Technology,4,2024
+STU00334,Science,8,2023
+STU00335,Commerce,5,2023
+STU00336,Science,1,2025
+STU00337,Arts,6,2023
+STU00338,Information Technology,5,2022
+STU00339,Information Technology,4,2026
+STU00340,Arts,4,2023
+STU00341,Management,3,2025
+STU00342,Information Technology,5,2025
+STU00343,Management,5,2026
+STU00344,Management,4,2025
+STU00345,Arts,3,2025
+STU00346,Information Technology,4,2026
+STU00347,Arts,4,2026
+STU00348,Arts,4,2022
+STU00349,Information Technology,3,2025
+STU00350,Computer Science,5,2022
+STU00351,Management,2,2026
+STU00352,Computer Science,5,2022
+STU00353,Information Technology,1,2023
+STU00354,Commerce,4,2022
+STU00355,Arts,7,2025
+STU00356,Arts,7,2022
+STU00357,Computer Science,6,2022
+STU00358,Arts,6,2024
+STU00359,Computer Science,1,2026
+STU00360,Science,3,2024
+STU00361,Arts,6,2024
+STU00362,Arts,7,2025
+STU00363,Information Technology,5,2024
+STU00364,Arts,7,2023
+STU00365,Computer Science,3,2024
+STU00366,Management,2,2022
+STU00367,Commerce,1,2023
+STU00368,Information Technology,5,2025
+STU00369,Computer Science,6,2023
+STU00370,Science,3,2022
+STU00371,Commerce,7,2022
+STU00372,Management,6,2026
+STU00373,Commerce,3,2023
+STU00374,Commerce,2,2022
+STU00375,Arts,6,2025
+STU00376,Computer Science,6,2024
+STU00377,Science,2,2024
+STU00378,Science,3,2026
+STU00379,Commerce,4,2023
+STU00380,Information Technology,5,2024
+STU00381,Computer Science,2,2025
+STU00382,Arts,8,2025
+STU00383,Arts,4,2023
+STU00384,Information Technology,4,2025
+STU00385,Computer Science,1,2025
+STU00386,Computer Science,8,2022
+STU00387,Computer Science,2,2022
+STU00388,Science,8,2025
+STU00389,Arts,4,2022
+STU00390,Computer Science,7,2026
+STU00391,Science,2,2022
+STU00392,Information Technology,2,2026
+STU00393,Commerce,7,2025
+STU00394,Management,7,2024
+STU00395,Science,5,2023
+STU00396,Arts,1,2023
+STU00397,Computer Science,8,2025
+STU00398,Information Technology,4,2025
+STU00399,Information Technology,8,2023
+STU00400,Information Technology,7,2024
+STU00401,Arts,7,2026
+STU00402,Science,6,2023
+STU00403,Information Technology,6,2025
+STU00404,Arts,5,2022
+STU00405,Commerce,1,2026
+STU00406,Management,4,2022
+STU00407,Commerce,6,2023
+STU00408,Computer Science,7,2024
+STU00409,Arts,5,2023
+STU00410,Computer Science,6,2022
+STU00411,Information Technology,1,2025
+STU00412,Information Technology,4,2022
+STU00413,Information Technology,5,2026
+STU00414,Computer Science,8,2022
+STU00415,Computer Science,3,2023
+STU00416,Science,2,2026
+STU00417,Arts,3,2022
+STU00418,Computer Science,2,2022
+STU00419,Information Technology,5,2025
+STU00420,Management,6,2022
+STU00421,Arts,7,2026
+STU00422,Science,8,2024
+STU00423,Science,1,2026
+STU00424,Management,2,2023
+STU00425,Commerce,3,2022
+STU00426,Information Technology,2,2026
+STU00427,Arts,7,2025
+STU00428,Science,2,2026
+STU00429,Computer Science,1,2023
+STU00430,Science,7,2024
+STU00431,Computer Science,8,2024
+STU00432,Science,2,2024
+STU00433,Science,3,2023
+STU00434,Computer Science,5,2023
+STU00435,Commerce,5,2025
+STU00436,Computer Science,8,2022
+STU00437,Management,4,2023
+STU00438,Arts,1,2023
+STU00439,Computer Science,4,2022
+STU00440,Commerce,5,2022
+STU00441,Arts,5,2024
+STU00442,Information Technology,5,2022
+STU00443,Computer Science,8,2023
+STU00444,Commerce,7,2024
+STU00445,Management,3,2026
+STU00446,Management,3,2022
+STU00447,Information Technology,6,2024
+STU00448,Arts,4,2022
+STU00449,Management,4,2024
+STU00450,Information Technology,2,2024
+STU00451,Arts,3,2025
+STU00452,Arts,6,2024
+STU00453,Commerce,7,2026
+STU00454,Computer Science,7,2022
+STU00455,Management,3,2022
+STU00456,Management,2,2022
+STU00457,Computer Science,2,2023
+STU00458,Management,4,2022
+STU00459,Arts,5,2022
+STU00460,Computer Science,8,2023
+STU00461,Science,8,2026
+STU00462,Computer Science,1,2026
+STU00463,Science,6,2022
+STU00464,Commerce,3,2026
+STU00465,Computer Science,2,2023
+STU00466,Arts,5,2024
+STU00467,Computer Science,1,2023
+STU00468,Management,3,2024
+STU00469,Information Technology,5,2025
+STU00470,Arts,3,2025
+STU00471,Science,5,2024
+STU00472,Science,4,2025
+STU00473,Commerce,7,2025
+STU00474,Commerce,2,2022
+STU00475,Management,1,2023
+STU00476,Science,5,2022
+STU00477,Arts,3,2025
+STU00478,Computer Science,6,2024
+STU00479,Management,1,2025
+STU00480,Computer Science,5,2024
+STU00481,Information Technology,8,2023
+STU00482,Science,1,2022
+STU00483,Information Technology,3,2026
+STU00484,Science,7,2023
+STU00485,Commerce,5,2022
+STU00486,Information Technology,2,2023
+STU00487,Commerce,2,2026
+STU00488,Management,7,2023
+STU00489,Science,7,2026
+STU00490,Management,3,2024
+STU00491,Arts,4,2026
+STU00492,Arts,7,2025
+STU00493,Science,2,2022
+STU00494,Management,2,2024
+STU00495,Information Technology,7,2024
+STU00496,Commerce,2,2023
+STU00497,Computer Science,7,2024
+STU00498,Commerce,4,2022
+STU00499,Arts,8,2025
+STU00500,Commerce,1,2026
+STU00501,Computer Science,8,2022
+STU00502,Management,2,2024
+STU00503,Arts,1,2025
+STU00504,Arts,6,2022
+STU00505,Information Technology,5,2023
+STU00506,Commerce,7,2023
+STU00507,Management,1,2022
+STU00508,Information Technology,1,2026
+STU00509,Information Technology,5,2024
+STU00510,Information Technology,8,2025
+STU00511,Arts,4,2024
+STU00512,Science,7,2026
+STU00513,Arts,8,2026
+STU00514,Science,7,2025
+STU00515,Arts,5,2023
+STU00516,Computer Science,6,2024
+STU00517,Arts,5,2026
+STU00518,Computer Science,6,2024
+STU00519,Commerce,5,2024
+STU00520,Management,5,2022
+STU00521,Commerce,4,2026
+STU00522,Computer Science,6,2025
+STU00523,Information Technology,7,2023
+STU00524,Science,8,2024
+STU00525,Information Technology,5,2024
+STU00526,Information Technology,1,2022
+STU00527,Arts,5,2026
+STU00528,Computer Science,3,2026
+STU00529,Arts,1,2026
+STU00530,Arts,1,2023
+STU00531,Management,5,2023
+STU00532,Computer Science,8,2022
+STU00533,Computer Science,5,2025
+STU00534,Information Technology,4,2023
+STU00535,Management,1,2026
+STU00536,Computer Science,6,2026
+STU00537,Commerce,1,2022
+STU00538,Computer Science,7,2026
+STU00539,Management,7,2022
+STU00540,Computer Science,8,2024
+STU00541,Science,3,2024
+STU00542,Computer Science,2,2026
+STU00543,Information Technology,3,2025
+STU00544,Information Technology,7,2026
+STU00545,Science,2,2024
+STU00546,Computer Science,8,2026
+STU00547,Commerce,2,2026
+STU00548,Management,1,2026
+STU00549,Management,2,2024
+STU00550,Science,7,2023
+STU00551,Science,5,2026
+STU00552,Commerce,3,2025
+STU00553,Science,6,2026
+STU00554,Information Technology,6,2024
+STU00555,Arts,5,2026
+STU00556,Management,5,2025
+STU00557,Science,1,2025
+STU00558,Arts,3,2022
+STU00559,Science,5,2024
+STU00560,Arts,2,2025
+STU00561,Management,4,2025
+STU00562,Computer Science,1,2026
+STU00563,Commerce,7,2023
+STU00564,Information Technology,1,2023
+STU00565,Arts,1,2026
+STU00566,Information Technology,6,2026
+STU00567,Information Technology,2,2022
+STU00568,Information Technology,3,2023
+STU00569,Management,3,2026
+STU00570,Management,2,2022
+STU00571,Arts,7,2025
+STU00572,Commerce,6,2022
+STU00573,Information Technology,2,2022
+STU00574,Computer Science,6,2025
+STU00575,Computer Science,6,2025
+STU00576,Commerce,5,2024
+STU00577,Arts,5,2026
+STU00578,Management,8,2023
+STU00579,Arts,4,2024
+STU00580,Computer Science,4,2025
+STU00581,Computer Science,5,2025
+STU00582,Arts,7,2023
+STU00583,Computer Science,6,2025
+STU00584,Computer Science,1,2024
+STU00585,Commerce,4,2024
+STU00586,Arts,6,2026
+STU00587,Science,2,2023
+STU00588,Computer Science,8,2025
+STU00589,Arts,7,2026
+STU00590,Arts,7,2025
+STU00591,Science,1,2026
+STU00592,Arts,5,2024
+STU00593,Information Technology,5,2023
+STU00594,Arts,6,2026
+STU00595,Information Technology,7,2025
+STU00596,Science,3,2023
+STU00597,Management,5,2023
+STU00598,Science,6,2023
+STU00599,Management,7,2026
+STU00600,Management,7,2022
+STU00601,Management,3,2025
+STU00602,Science,8,2024
+STU00603,Science,1,2022
+STU00604,Computer Science,4,2025
+STU00605,Science,5,2025
+STU00606,Management,1,2025
+STU00607,Information Technology,4,2024
+STU00608,Management,5,2023
+STU00609,Arts,5,2022
+STU00610,Arts,1,2022
+STU00611,Arts,3,2023
+STU00612,Commerce,2,2025
+STU00613,Science,6,2022
+STU00614,Commerce,3,2026
+STU00615,Science,5,2024
+STU00616,Management,6,2023
+STU00617,Information Technology,7,2026
+STU00618,Information Technology,2,2022
+STU00619,Computer Science,8,2026
+STU00620,Computer Science,2,2023
+STU00621,Commerce,1,2023
+STU00622,Commerce,1,2024
+STU00623,Computer Science,2,2026
+STU00624,Commerce,7,2023
+STU00625,Management,2,2026
+STU00626,Information Technology,6,2023
+STU00627,Commerce,4,2023
+STU00628,Commerce,1,2025
+STU00629,Management,4,2025
+STU00630,Commerce,1,2023
+STU00631,Science,4,2022
+STU00632,Information Technology,5,2023
+STU00633,Commerce,5,2024
+STU00634,Commerce,3,2022
+STU00635,Information Technology,7,2022
+STU00636,Science,5,2026
+STU00637,Information Technology,3,2022
+STU00638,Information Technology,4,2024
+STU00639,Science,1,2025
+STU00640,Arts,8,2023
+STU00641,Science,7,2024
+STU00642,Arts,3,2022
+STU00643,Arts,6,2025
+STU00644,Commerce,6,2025
+STU00645,Science,5,2026
+STU00646,Information Technology,1,2026
+STU00647,Commerce,8,2023
+STU00648,Management,8,2022
+STU00649,Arts,8,2023
+STU00650,Arts,8,2022
+STU00651,Commerce,8,2024
+STU00652,Management,6,2022
+STU00653,Information Technology,1,2026
+STU00654,Science,4,2025
+STU00655,Management,2,2023
+STU00656,Management,2,2026
+STU00657,Science,7,2025
+STU00658,Management,7,2024
+STU00659,Computer Science,5,2022
+STU00660,Information Technology,6,2023
+STU00661,Information Technology,2,2024
+STU00662,Science,2,2025
+STU00663,Computer Science,7,2023
+STU00664,Information Technology,4,2025
+STU00665,Management,5,2023
+STU00666,Science,4,2023
+STU00667,Management,2,2024
+STU00668,Arts,7,2022
+STU00669,Arts,7,2024
+STU00670,Computer Science,6,2023
+STU00671,Arts,3,2023
+STU00672,Management,6,2025
+STU00673,Management,8,2023
+STU00674,Computer Science,6,2025
+STU00675,Management,4,2025
+STU00676,Science,3,2025
+STU00677,Management,5,2023
+STU00678,Computer Science,3,2026
+STU00679,Management,5,2023
+STU00680,Arts,1,2023
+STU00681,Science,2,2026
+STU00682,Computer Science,7,2023
+STU00683,Arts,4,2025
+STU00684,Arts,4,2022
+STU00685,Information Technology,5,2025
+STU00686,Science,4,2026
+STU00687,Commerce,7,2025
+STU00688,Management,2,2024
+STU00689,Commerce,7,2026
+STU00690,Science,2,2023
+STU00691,Arts,3,2023
+STU00692,Science,5,2022
+STU00693,Arts,8,2025
+STU00694,Arts,2,2025
+STU00695,Computer Science,5,2025
+STU00696,Information Technology,1,2025
+STU00697,Science,1,2022
+STU00698,Management,7,2025
+STU00699,Computer Science,6,2025
+STU00700,Computer Science,4,2023
+STU00701,Management,5,2024
+STU00702,Management,4,2026
+STU00703,Information Technology,3,2024
+STU00704,Information Technology,4,2025
+STU00705,Computer Science,3,2024
+STU00706,Management,7,2025
+STU00707,Computer Science,4,2025
+STU00708,Management,3,2025
+STU00709,Commerce,5,2025
+STU00710,Commerce,7,2026
+STU00711,Science,3,2023
+STU00712,Management,8,2026
+STU00713,Science,4,2025
+STU00714,Science,6,2024
+STU00715,Arts,8,2023
+STU00716,Science,4,2024
+STU00717,Management,2,2025
+STU00718,Commerce,6,2023
+STU00719,Information Technology,1,2023
+STU00720,Management,4,2026
+STU00721,Computer Science,8,2024
+STU00722,Arts,4,2025
+STU00723,Arts,6,2022
+STU00724,Computer Science,5,2022
+STU00725,Science,2,2026
+STU00726,Computer Science,3,2022
+STU00727,Science,5,2025
+STU00728,Computer Science,1,2026
+STU00729,Commerce,4,2024
+STU00730,Management,4,2026
+STU00731,Science,7,2024
+STU00732,Commerce,1,2026
+STU00733,Arts,7,2023
+STU00734,Science,4,2024
+STU00735,Information Technology,6,2023
+STU00736,Science,5,2025
+STU00737,Science,3,2022
+STU00738,Commerce,8,2026
+STU00739,Science,2,2022
+STU00740,Arts,1,2023
+STU00741,Science,7,2024
+STU00742,Science,5,2022
+STU00743,Management,8,2024
+STU00744,Information Technology,4,2026
+STU00745,Science,1,2026
+STU00746,Commerce,1,2022
+STU00747,Management,4,2024
+STU00748,Information Technology,2,2024
+STU00749,Information Technology,8,2022
+STU00750,Computer Science,1,2025
+STU00751,Arts,8,2024
+STU00752,Computer Science,2,2025
+STU00753,Computer Science,1,2023
+STU00754,Arts,3,2023
+STU00755,Management,2,2025
+STU00756,Commerce,4,2025
+STU00757,Science,3,2022
+STU00758,Commerce,5,2023
+STU00759,Computer Science,5,2024
+STU00760,Science,1,2026
+STU00761,Information Technology,1,2023
+STU00762,Management,2,2023
+STU00763,Arts,2,2026
+STU00764,Arts,1,2025
+STU00765,Commerce,3,2026
+STU00766,Science,5,2025
+STU00767,Management,3,2026
+STU00768,Commerce,3,2022
+STU00769,Computer Science,4,2023
+STU00770,Commerce,5,2023
+STU00771,Management,3,2022
+STU00772,Arts,2,2025
+STU00773,Computer Science,4,2025
+STU00774,Science,1,2022
+STU00775,Arts,4,2022
+STU00776,Arts,8,2022
+STU00777,Commerce,4,2024
+STU00778,Computer Science,1,2024
+STU00779,Information Technology,6,2023
+STU00780,Arts,2,2026
+STU00781,Arts,2,2023
+STU00782,Management,2,2024
+STU00783,Computer Science,8,2024
+STU00784,Computer Science,8,2023
+STU00785,Commerce,5,2026
+STU00786,Management,5,2026
+STU00787,Computer Science,6,2022
+STU00788,Science,5,2024
+STU00789,Management,5,2022
+STU00790,Computer Science,8,2024
+STU00791,Computer Science,6,2025
+STU00792,Commerce,1,2024
+STU00793,Science,4,2023
+STU00794,Science,8,2023
+STU00795,Commerce,4,2023
+STU00796,Information Technology,2,2023
+STU00797,Arts,7,2023
+STU00798,Commerce,5,2025
+STU00799,Information Technology,5,2022
+STU00800,Commerce,4,2022
+STU00801,Computer Science,1,2024
+STU00802,Information Technology,4,2025
+STU00803,Management,4,2023
+STU00804,Arts,8,2023
+STU00805,Science,3,2025
+STU00806,Science,2,2023
+STU00807,Management,4,2025
+STU00808,Computer Science,8,2022
+STU00809,Commerce,4,2022
+STU00810,Arts,4,2024
+STU00811,Computer Science,6,2023
+STU00812,Arts,6,2025
+STU00813,Science,3,2024
+STU00814,Information Technology,8,2023
+STU00815,Science,5,2022
+STU00816,Arts,1,2022
+STU00817,Computer Science,4,2025
+STU00818,Computer Science,8,2023
+STU00819,Management,4,2024
+STU00820,Arts,5,2026
+STU00821,Computer Science,5,2026
+STU00822,Management,6,2023
+STU00823,Computer Science,7,2022
+STU00824,Management,2,2025
+STU00825,Management,5,2025
+STU00826,Computer Science,5,2023
+STU00827,Science,2,2024
+STU00828,Arts,6,2022
+STU00829,Arts,1,2025
+STU00830,Computer Science,4,2025
+STU00831,Information Technology,3,2023
+STU00832,Information Technology,2,2024
+STU00833,Commerce,7,2023
+STU00834,Computer Science,2,2022
+STU00835,Arts,3,2022
+STU00836,Science,7,2026
+STU00837,Science,8,2024
+STU00838,Information Technology,1,2022
+STU00839,Computer Science,3,2022
+STU00840,Arts,6,2023
+STU00841,Information Technology,7,2026
+STU00842,Management,8,2023
+STU00843,Arts,5,2026
+STU00844,Computer Science,1,2024
+STU00845,Computer Science,7,2025
+STU00846,Computer Science,2,2025
+STU00847,Computer Science,1,2022
+STU00848,Computer Science,6,2022
+STU00849,Science,5,2026
+STU00850,Management,1,2026
+STU00851,Arts,2,2022
+STU00852,Science,5,2025
+STU00853,Arts,3,2026
+STU00854,Information Technology,6,2026
+STU00855,Information Technology,4,2023
+STU00856,Arts,5,2026
+STU00857,Information Technology,4,2025
+STU00858,Computer Science,3,2026
+STU00859,Science,3,2022
+STU00860,Science,6,2025
+STU00861,Arts,5,2022
+STU00862,Arts,5,2023
+STU00863,Computer Science,5,2022
+STU00864,Science,2,2024
+STU00865,Arts,8,2026
+STU00866,Science,5,2025
+STU00867,Science,6,2023
+STU00868,Arts,8,2024
+STU00869,Commerce,8,2023
+STU00870,Computer Science,6,2025
+STU00871,Commerce,7,2023
+STU00872,Information Technology,4,2022
+STU00873,Computer Science,6,2024
+STU00874,Computer Science,3,2026
+STU00875,Science,6,2024
+STU00876,Management,1,2023
+STU00877,Management,8,2022
+STU00878,Science,2,2026
+STU00879,Management,6,2025
+STU00880,Management,1,2022
+STU00881,Computer Science,2,2022
+STU00882,Arts,8,2022
+STU00883,Commerce,7,2023
+STU00884,Computer Science,2,2026
+STU00885,Science,2,2022
+STU00886,Science,7,2026
+STU00887,Computer Science,8,2022
+STU00888,Information Technology,2,2025
+STU00889,Computer Science,6,2023
+STU00890,Information Technology,3,2026
+STU00891,Computer Science,6,2024
+STU00892,Science,4,2023
+STU00893,Management,2,2023
+STU00894,Arts,3,2026
+STU00895,Science,5,2024
+STU00896,Management,7,2023
+STU00897,Management,1,2025
+STU00898,Computer Science,8,2024
+STU00899,Computer Science,6,2025
+STU00900,Management,8,2024
+STU00901,Computer Science,8,2022
+STU00902,Computer Science,2,2022
+STU00903,Information Technology,1,2022
+STU00904,Arts,7,2024
+STU00905,Commerce,2,2024
+STU00906,Science,2,2025
+STU00907,Commerce,4,2026
+STU00908,Information Technology,8,2022
+STU00909,Commerce,7,2026
+STU00910,Computer Science,5,2026
+STU00911,Science,2,2025
+STU00912,Information Technology,3,2024
+STU00913,Commerce,6,2022
+STU00914,Arts,2,2022
+STU00915,Management,5,2022
+STU00916,Commerce,1,2025
+STU00917,Management,3,2024
+STU00918,Science,2,2022
+STU00919,Information Technology,6,2022
+STU00920,Management,8,2022
+STU00921,Arts,2,2025
+STU00922,Management,7,2025
+STU00923,Commerce,6,2025
+STU00924,Computer Science,8,2022
+STU00925,Information Technology,8,2022
+STU00926,Arts,1,2022
+STU00927,Management,6,2025
+STU00928,Information Technology,5,2025
+STU00929,Commerce,1,2023
+STU00930,Management,3,2022
+STU00931,Management,8,2023
+STU00932,Science,5,2026
+STU00933,Information Technology,3,2022
+STU00934,Management,3,2025
+STU00935,Commerce,7,2024
+STU00936,Arts,3,2022
+STU00937,Computer Science,2,2026
+STU00938,Computer Science,5,2024
+STU00939,Commerce,8,2025
+STU00940,Management,2,2022
+STU00941,Science,3,2023
+STU00942,Commerce,4,2025
+STU00943,Arts,2,2025
+STU00944,Commerce,6,2022
+STU00945,Computer Science,3,2025
+STU00946,Computer Science,2,2026
+STU00947,Arts,3,2025
+STU00948,Computer Science,8,2023
+STU00949,Arts,8,2026
+STU00950,Information Technology,5,2025
+STU00951,Computer Science,4,2022
+STU00952,Information Technology,7,2022
+STU00953,Management,2,2026
+STU00954,Commerce,6,2023
+STU00955,Science,6,2022
+STU00956,Management,6,2024
+STU00957,Commerce,2,2024
+STU00958,Management,6,2024
+STU00959,Arts,5,2025
+STU00960,Commerce,8,2026
+STU00961,Computer Science,2,2025
+STU00962,Commerce,5,2022
+STU00963,Arts,7,2022
+STU00964,Information Technology,3,2022
+STU00965,Arts,6,2023
+STU00966,Management,1,2023
+STU00967,Management,6,2026
+STU00968,Information Technology,5,2023
+STU00969,Arts,2,2022
+STU00970,Computer Science,1,2026
+STU00971,Information Technology,6,2023
+STU00972,Commerce,2,2026
+STU00973,Commerce,4,2025
+STU00974,Commerce,1,2026
+STU00975,Computer Science,8,2026
+STU00976,Information Technology,5,2022
+STU00977,Computer Science,8,2025
+STU00978,Management,2,2024
+STU00979,Commerce,2,2025
+STU00980,Management,5,2025
+STU00981,Management,5,2024
+STU00982,Science,7,2023
+STU00983,Management,8,2026
+STU00984,Management,7,2025
+STU00985,Management,2,2026
+STU00986,Management,3,2023
+STU00987,Management,8,2026
+STU00988,Information Technology,5,2023
+STU00989,Information Technology,7,2024
+STU00990,Science,5,2026
+STU00991,Commerce,1,2023
+STU00992,Management,4,2023
+STU00993,Information Technology,7,2026
+STU00994,Commerce,6,2026
+STU00995,Management,2,2023
+STU00996,Management,2,2023
+STU00997,Management,7,2023
+STU00998,Commerce,8,2022
+STU00999,Arts,7,2024
+STU01000,Management,1,2023
+STU01001,Science,5,2026
+STU01002,Science,7,2022
+STU01003,Management,6,2025
+STU01004,Arts,5,2024
+STU01005,Computer Science,4,2025
+STU01006,Arts,2,2022
+STU01007,Arts,3,2024
+STU01008,Management,6,2025
+STU01009,Science,1,2023
+STU01010,Management,1,2026
+STU01011,Information Technology,4,2024
+STU01012,Science,7,2023
+STU01013,Information Technology,6,2022
+STU01014,Information Technology,5,2022
+STU01015,Management,5,2024
+STU01016,Arts,1,2024
+STU01017,Commerce,3,2026
+STU01018,Commerce,1,2025
+STU01019,Computer Science,7,2022
+STU01020,Computer Science,7,2024
+STU01021,Computer Science,3,2024
+STU01022,Computer Science,3,2022
+STU01023,Arts,3,2025
+STU01024,Arts,8,2024
+STU01025,Science,4,2022
+STU01026,Computer Science,7,2024
+STU01027,Computer Science,4,2025
+STU01028,Information Technology,6,2023
+STU01029,Management,5,2023
+STU01030,Commerce,3,2022
+STU01031,Commerce,8,2023
+STU01032,Information Technology,6,2026
+STU01033,Science,7,2025
+STU01034,Information Technology,8,2022
+STU01035,Computer Science,2,2024
+STU01036,Science,1,2022
+STU01037,Arts,5,2024
+STU01038,Computer Science,3,2022
+STU01039,Commerce,4,2025
+STU01040,Science,2,2024
+STU01041,Science,4,2025
+STU01042,Arts,4,2024
+STU01043,Commerce,3,2023
+STU01044,Commerce,6,2023
+STU01045,Science,5,2023
+STU01046,Computer Science,4,2024
+STU01047,Information Technology,1,2024
+STU01048,Management,5,2025
+STU01049,Science,2,2022
+STU01050,Computer Science,3,2023
+STU01051,Management,4,2026
+STU01052,Commerce,2,2026
+STU01053,Management,4,2026
+STU01054,Arts,3,2023
+STU01055,Computer Science,7,2022
+STU01056,Arts,7,2022
+STU01057,Commerce,1,2022
+STU01058,Science,5,2026
+STU01059,Commerce,6,2026
+STU01060,Information Technology,4,2026
+STU01061,Science,4,2025
+STU01062,Science,7,2023
+STU01063,Computer Science,4,2024
+STU01064,Science,1,2026
+STU01065,Science,3,2026
+STU01066,Commerce,3,2024
+STU01067,Arts,4,2026
+STU01068,Management,2,2023
+STU01069,Commerce,2,2024
+STU01070,Computer Science,8,2026
+STU01071,Science,2,2023
+STU01072,Information Technology,6,2025
+STU01073,Science,6,2024
+STU01074,Management,5,2023
+STU01075,Commerce,8,2023
+STU01076,Computer Science,1,2025
+STU01077,Science,3,2024
+STU01078,Computer Science,2,2023
+STU01079,Commerce,5,2025
+STU01080,Arts,6,2022
+STU01081,Arts,8,2022
+STU01082,Arts,4,2026
+STU01083,Arts,2,2025
+STU01084,Management,8,2024
+STU01085,Information Technology,6,2022
+STU01086,Arts,7,2024
+STU01087,Science,4,2024
+STU01088,Arts,4,2024
+STU01089,Management,4,2022
+STU01090,Computer Science,6,2024
+STU01091,Management,2,2024
+STU01092,Commerce,8,2023
+STU01093,Arts,2,2022
+STU01094,Commerce,4,2026
+STU01095,Information Technology,3,2025
+STU01096,Computer Science,6,2025
+STU01097,Arts,6,2025
+STU01098,Science,8,2025
+STU01099,Computer Science,7,2022
+STU01100,Commerce,2,2024
+STU01101,Commerce,2,2026
+STU01102,Commerce,8,2023
+STU01103,Arts,4,2026
+STU01104,Computer Science,1,2022
+STU01105,Information Technology,7,2023
+STU01106,Information Technology,6,2023
+STU01107,Information Technology,1,2025
+STU01108,Arts,7,2022
+STU01109,Arts,5,2023
+STU01110,Computer Science,5,2025
+STU01111,Management,7,2023
+STU01112,Information Technology,4,2026
+STU01113,Information Technology,4,2026
+STU01114,Information Technology,5,2023
+STU01115,Information Technology,2,2024
+STU01116,Commerce,2,2023
+STU01117,Arts,7,2023
+STU01118,Management,2,2025
+STU01119,Science,5,2023
+STU01120,Commerce,3,2022
+STU01121,Computer Science,2,2023
+STU01122,Computer Science,5,2026
+STU01123,Information Technology,7,2023
+STU01124,Information Technology,4,2023
+STU01125,Arts,2,2025
+STU01126,Arts,2,2022
+STU01127,Arts,2,2023
+STU01128,Management,8,2022
+STU01129,Management,3,2026
+STU01130,Management,3,2026
+STU01131,Commerce,1,2025
+STU01132,Science,4,2023
+STU01133,Science,8,2025
+STU01134,Science,4,2025
+STU01135,Management,6,2026
+STU01136,Computer Science,2,2022
+STU01137,Science,2,2025
+STU01138,Commerce,6,2022
+STU01139,Science,1,2024
+STU01140,Management,4,2026
+STU01141,Arts,3,2022
+STU01142,Commerce,1,2022
+STU01143,Arts,5,2026
+STU01144,Arts,8,2022
+STU01145,Information Technology,1,2025
+STU01146,Commerce,7,2024
+STU01147,Management,5,2023
+STU01148,Science,6,2026
+STU01149,Science,1,2026
+STU01150,Arts,7,2023
+STU01151,Commerce,1,2022
+STU01152,Management,8,2022
+STU01153,Commerce,6,2022
+STU01154,Arts,3,2026
+STU01155,Information Technology,1,2024
+STU01156,Management,5,2025
+STU01157,Computer Science,1,2023
+STU01158,Arts,5,2026
+STU01159,Commerce,7,2025
+STU01160,Commerce,3,2025
+STU01161,Management,2,2024
+STU01162,Commerce,2,2025
+STU01163,Arts,2,2024
+STU01164,Management,1,2023
+STU01165,Management,2,2024
+STU01166,Computer Science,6,2023
+STU01167,Computer Science,3,2026
+STU01168,Commerce,7,2025
+STU01169,Arts,7,2025
+STU01170,Arts,7,2025
+STU01171,Management,5,2024
+STU01172,Management,3,2026
+STU01173,Commerce,8,2023
+STU01174,Information Technology,2,2024
+STU01175,Computer Science,4,2022
+STU01176,Commerce,4,2023
+STU01177,Information Technology,6,2024
+STU01178,Information Technology,5,2024
+STU01179,Information Technology,7,2026
+STU01180,Computer Science,8,2025
+STU01181,Management,4,2024
+STU01182,Arts,7,2024
+STU01183,Science,2,2025
+STU01184,Commerce,8,2025
+STU01185,Commerce,2,2023
+STU01186,Information Technology,7,2024
+STU01187,Computer Science,4,2024
+STU01188,Management,8,2022
+STU01189,Management,2,2026
+STU01190,Computer Science,4,2024
+STU01191,Commerce,8,2023
+STU01192,Information Technology,1,2025
+STU01193,Information Technology,3,2025
+STU01194,Science,1,2026
+STU01195,Management,3,2022
+STU01196,Management,4,2024
+STU01197,Science,5,2022
+STU01198,Arts,3,2024
+STU01199,Science,2,2024
+STU01200,Management,2,2024
+STU01201,Arts,8,2026
+STU01202,Commerce,8,2024
+STU01203,Arts,2,2024
+STU01204,Science,2,2022
+STU01205,Management,1,2023
+STU01206,Arts,8,2026
+STU01207,Management,6,2024
+STU01208,Science,7,2026
+STU01209,Information Technology,3,2024
+STU01210,Arts,6,2024
+STU01211,Management,1,2024
+STU01212,Science,6,2024
+STU01213,Commerce,5,2022
+STU01214,Arts,3,2022
+STU01215,Computer Science,6,2024
+STU01216,Computer Science,6,2024
+STU01217,Management,4,2024
+STU01218,Science,2,2024
+STU01219,Science,1,2023
+STU01220,Commerce,8,2025
+STU01221,Management,3,2025
+STU01222,Management,3,2022
+STU01223,Arts,6,2024
+STU01224,Management,3,2025
+STU01225,Commerce,4,2025
+STU01226,Arts,6,2023
+STU01227,Computer Science,5,2026
+STU01228,Arts,6,2025
+STU01229,Computer Science,1,2024
+STU01230,Information Technology,4,2025
+STU01231,Science,4,2026
+STU01232,Science,6,2023
+STU01233,Arts,2,2022
+STU01234,Science,2,2024
+STU01235,Management,7,2022
+STU01236,Commerce,6,2026
+STU01237,Computer Science,7,2026
+STU01238,Computer Science,3,2025
+STU01239,Information Technology,8,2026
+STU01240,Computer Science,3,2022
+STU01241,Management,6,2025
+STU01242,Science,2,2024
+STU01243,Arts,8,2023
+STU01244,Commerce,3,2023
+STU01245,Arts,7,2024
+STU01246,Arts,3,2025
+STU01247,Arts,7,2022
+STU01248,Commerce,4,2025
+STU01249,Information Technology,1,2026
+STU01250,Arts,2,2022
+STU01251,Information Technology,6,2026
+STU01252,Commerce,2,2025
+STU01253,Computer Science,3,2023
+STU01254,Science,5,2025
+STU01255,Management,3,2025
+STU01256,Computer Science,2,2025
+STU01257,Information Technology,5,2022
+STU01258,Management,6,2022
+STU01259,Management,6,2025
+STU01260,Science,8,2023
+STU01261,Information Technology,1,2023
+STU01262,Arts,4,2024
+STU01263,Commerce,2,2025
+STU01264,Science,8,2022
+STU01265,Information Technology,5,2026
+STU01266,Computer Science,1,2024
+STU01267,Computer Science,6,2022
+STU01268,Commerce,1,2022
+STU01269,Arts,3,2026
+STU01270,Computer Science,6,2022
+STU01271,Commerce,5,2024
+STU01272,Computer Science,7,2025
+STU01273,Arts,5,2024
+STU01274,Science,7,2023
+STU01275,Science,5,2022
+STU01276,Science,1,2025
+STU01277,Management,1,2024
+STU01278,Science,7,2022
+STU01279,Computer Science,1,2022
+STU01280,Arts,4,2024
+STU01281,Science,1,2022
+STU01282,Science,3,2023
+STU01283,Commerce,5,2022
+STU01284,Science,2,2025
+STU01285,Commerce,4,2025
+STU01286,Computer Science,8,2025
+STU01287,Arts,1,2022
+STU01288,Information Technology,1,2023
+STU01289,Computer Science,3,2023
+STU01290,Management,7,2025
+STU01291,Information Technology,4,2026
+STU01292,Arts,6,2023
+STU01293,Commerce,1,2025
+STU01294,Computer Science,6,2024
+STU01295,Arts,1,2026
+STU01296,Management,6,2022
+STU01297,Information Technology,2,2026
+STU01298,Science,7,2024
+STU01299,Management,3,2023
+STU01300,Computer Science,2,2022
+STU01301,Science,3,2026
+STU01302,Commerce,1,2026
+STU01303,Science,2,2022
+STU01304,Arts,5,2024
+STU01305,Management,3,2025
+STU01306,Science,3,2024
+STU01307,Information Technology,7,2022
+STU01308,Information Technology,1,2023
+STU01309,Commerce,4,2023
+STU01310,Arts,2,2023
+STU01311,Management,4,2026
+STU01312,Commerce,3,2023
+STU01313,Science,1,2025
+STU01314,Arts,1,2026
+STU01315,Arts,7,2025
+STU01316,Information Technology,1,2025
+STU01317,Science,7,2022
+STU01318,Management,8,2022
+STU01319,Commerce,4,2025
+STU01320,Commerce,3,2025
+STU01321,Computer Science,7,2025
+STU01322,Information Technology,8,2024
+STU01323,Management,1,2024
+STU01324,Arts,8,2022
+STU01325,Arts,8,2023
+STU01326,Information Technology,2,2024
+STU01327,Science,1,2022
+STU01328,Computer Science,6,2022
+STU01329,Science,1,2022
+STU01330,Commerce,5,2023
+STU01331,Commerce,1,2026
+STU01332,Science,6,2025
+STU01333,Commerce,2,2026
+STU01334,Science,1,2023
+STU01335,Management,1,2024
+STU01336,Arts,2,2026
+STU01337,Management,5,2023
+STU01338,Information Technology,1,2025
+STU01339,Science,7,2025
+STU01340,Commerce,5,2026
+STU01341,Management,3,2026
+STU01342,Computer Science,8,2025
+STU01343,Computer Science,6,2024
+STU01344,Management,6,2026
+STU01345,Information Technology,2,2025
+STU01346,Arts,6,2023
+STU01347,Arts,5,2025
+STU01348,Science,8,2024
+STU01349,Science,4,2023
+STU01350,Management,6,2024
+STU01351,Computer Science,3,2025
+STU01352,Commerce,1,2026
+STU01353,Commerce,2,2024
+STU01354,Arts,7,2022
+STU01355,Information Technology,6,2026
+STU01356,Commerce,3,2024
+STU01357,Commerce,6,2023
+STU01358,Computer Science,1,2025
+STU01359,Computer Science,1,2023
+STU01360,Commerce,5,2023
+STU01361,Computer Science,5,2026
+STU01362,Computer Science,8,2026
+STU01363,Commerce,7,2024
+STU01364,Information Technology,3,2023
+STU01365,Management,7,2026
+STU01366,Computer Science,4,2022
+STU01367,Information Technology,7,2025
+STU01368,Commerce,2,2024
+STU01369,Arts,1,2026
+STU01370,Management,1,2024
+STU01371,Arts,8,2026
+STU01372,Commerce,1,2022
+STU01373,Commerce,8,2025
+STU01374,Commerce,6,2022
+STU01375,Arts,2,2025
+STU01376,Arts,7,2022
+STU01377,Arts,2,2026
+STU01378,Science,2,2025
+STU01379,Management,5,2022
+STU01380,Management,3,2026
+STU01381,Arts,3,2023
+STU01382,Information Technology,2,2024
+STU01383,Commerce,5,2022
+STU01384,Arts,1,2022
+STU01385,Commerce,2,2023
+STU01386,Information Technology,5,2024
+STU01387,Management,4,2024
+STU01388,Information Technology,6,2026
+STU01389,Arts,2,2022
+STU01390,Arts,6,2025
+STU01391,Information Technology,7,2022
+STU01392,Management,4,2023
+STU01393,Arts,3,2022
+STU01394,Science,5,2022
+STU01395,Information Technology,5,2024
+STU01396,Management,1,2026
+STU01397,Management,5,2025
+STU01398,Management,2,2026
+STU01399,Computer Science,5,2024
+STU01400,Information Technology,8,2022
+STU01401,Arts,5,2023
+STU01402,Information Technology,7,2026
+STU01403,Information Technology,3,2022
+STU01404,Information Technology,8,2022
+STU01405,Information Technology,7,2026
+STU01406,Computer Science,8,2022
+STU01407,Commerce,6,2026
+STU01408,Arts,6,2025
+STU01409,Computer Science,5,2025
+STU01410,Information Technology,8,2024
+STU01411,Computer Science,7,2022
+STU01412,Management,4,2024
+STU01413,Information Technology,1,2026
+STU01414,Science,1,2026
+STU01415,Management,2,2024
+STU01416,Science,1,2026
+STU01417,Management,2,2025
+STU01418,Commerce,1,2022
+STU01419,Arts,8,2025
+STU01420,Commerce,1,2025
+STU01421,Arts,6,2024
+STU01422,Arts,3,2025
+STU01423,Management,2,2026
+STU01424,Science,6,2024
+STU01425,Information Technology,8,2023
+STU01426,Science,7,2026
+STU01427,Science,8,2026
+STU01428,Arts,5,2025
+STU01429,Information Technology,6,2025
+STU01430,Science,2,2022
+STU01431,Commerce,7,2024
+STU01432,Information Technology,6,2022
+STU01433,Information Technology,3,2024
+STU01434,Management,3,2026
+STU01435,Information Technology,5,2023
+STU01436,Computer Science,1,2026
+STU01437,Commerce,7,2022
+STU01438,Management,3,2022
+STU01439,Information Technology,1,2026
+STU01440,Arts,3,2022
+STU01441,Science,7,2025
+STU01442,Management,3,2025
+STU01443,Arts,5,2023
+STU01444,Commerce,7,2022
+STU01445,Computer Science,1,2023
+STU01446,Computer Science,7,2022
+STU01447,Arts,3,2025
+STU01448,Arts,6,2026
+STU01449,Science,2,2026
+STU01450,Computer Science,2,2026
+STU01451,Information Technology,7,2025
+STU01452,Computer Science,7,2026
+STU01453,Computer Science,8,2025
+STU01454,Information Technology,6,2025
+STU01455,Management,4,2026
+STU01456,Computer Science,2,2023
+STU01457,Arts,3,2024
+STU01458,Commerce,6,2026
+STU01459,Information Technology,3,2023
+STU01460,Management,4,2023
+STU01461,Science,2,2022
+STU01462,Information Technology,4,2023
+STU01463,Computer Science,2,2024
+STU01464,Computer Science,1,2026
+STU01465,Arts,2,2022
+STU01466,Computer Science,5,2025
+STU01467,Management,3,2025
+STU01468,Commerce,1,2026
+STU01469,Science,5,2025
+STU01470,Computer Science,2,2022
+STU01471,Arts,1,2024
+STU01472,Science,2,2026
+STU01473,Commerce,4,2026
+STU01474,Information Technology,8,2025
+STU01475,Arts,2,2026
+STU01476,Information Technology,3,2025
+STU01477,Commerce,2,2022
+STU01478,Commerce,3,2026
+STU01479,Information Technology,6,2022
+STU01480,Commerce,3,2023
+STU01481,Computer Science,6,2023
+STU01482,Computer Science,8,2025
+STU01483,Information Technology,8,2022
+STU01484,Computer Science,5,2025
+STU01485,Commerce,6,2026
+STU01486,Arts,8,2025
+STU01487,Computer Science,7,2023
+STU01488,Computer Science,3,2026
+STU01489,Computer Science,2,2023
+STU01490,Management,1,2025
+STU01491,Information Technology,8,2024
+STU01492,Commerce,5,2022
+STU01493,Computer Science,3,2022
+STU01494,Information Technology,3,2022
+STU01495,Commerce,3,2026
+STU01496,Commerce,7,2026
+STU01497,Management,5,2024
+STU01498,Science,8,2026
+STU01499,Commerce,3,2022
+STU01500,Arts,4,2026
+STU01501,Management,1,2023
+STU01502,Information Technology,8,2022
+STU01503,Information Technology,5,2025
+STU01504,Information Technology,5,2023
+STU01505,Management,4,2023
+STU01506,Information Technology,3,2025
+STU01507,Arts,8,2023
+STU01508,Commerce,4,2025
+STU01509,Arts,6,2022
+STU01510,Science,1,2022
+STU01511,Commerce,3,2023
+STU01512,Information Technology,7,2025
+STU01513,Science,1,2023
+STU01514,Information Technology,1,2022
+STU01515,Information Technology,7,2025
+STU01516,Arts,3,2024
+STU01517,Commerce,3,2024
+STU01518,Computer Science,5,2023
+STU01519,Commerce,2,2022
+STU01520,Commerce,1,2022
+STU01521,Arts,1,2025
+STU01522,Science,1,2022
+STU01523,Information Technology,2,2023
+STU01524,Computer Science,6,2026
+STU01525,Management,3,2023
+STU01526,Computer Science,1,2025
+STU01527,Information Technology,1,2023
+STU01528,Computer Science,4,2026
+STU01529,Computer Science,7,2026
+STU01530,Arts,3,2024
+STU01531,Computer Science,1,2025
+STU01532,Computer Science,2,2024
+STU01533,Arts,4,2026
+STU01534,Information Technology,2,2023
+STU01535,Science,8,2026
+STU01536,Computer Science,7,2025
+STU01537,Computer Science,3,2025
+STU01538,Computer Science,8,2023
+STU01539,Science,3,2026
+STU01540,Management,2,2025
+STU01541,Commerce,8,2026
+STU01542,Information Technology,8,2026
+STU01543,Computer Science,3,2022
+STU01544,Management,5,2026
+STU01545,Information Technology,2,2026
+STU01546,Management,6,2023
+STU01547,Science,6,2026
+STU01548,Arts,6,2024
+STU01549,Commerce,5,2023
+STU01550,Computer Science,6,2023
+STU01551,Information Technology,5,2023
+STU01552,Arts,7,2022
+STU01553,Management,2,2025
+STU01554,Management,4,2025
+STU01555,Commerce,4,2025
+STU01556,Computer Science,5,2024
+STU01557,Arts,2,2023
+STU01558,Science,3,2025
+STU01559,Arts,8,2026
+STU01560,Arts,1,2022
+STU01561,Information Technology,6,2023
+STU01562,Information Technology,6,2026
+STU01563,Information Technology,4,2026
+STU01564,Arts,1,2026
+STU01565,Management,1,2022
+STU01566,Commerce,3,2024
+STU01567,Arts,1,2022
+STU01568,Management,1,2026
+STU01569,Arts,2,2024
+STU01570,Arts,2,2023
+STU01571,Computer Science,7,2022
+STU01572,Commerce,6,2025
+STU01573,Science,1,2026
+STU01574,Science,6,2026
+STU01575,Computer Science,2,2026
+STU01576,Information Technology,4,2026
+STU01577,Management,1,2025
+STU01578,Science,1,2026
+STU01579,Computer Science,2,2026
+STU01580,Management,4,2024
+STU01581,Information Technology,4,2025
+STU01582,Information Technology,3,2026
+STU01583,Management,5,2022
+STU01584,Commerce,6,2025
+STU01585,Management,6,2023
+STU01586,Information Technology,5,2022
+STU01587,Science,5,2022
+STU01588,Computer Science,4,2022
+STU01589,Arts,2,2026
+STU01590,Computer Science,4,2025
+STU01591,Science,1,2022
+STU01592,Commerce,8,2025
+STU01593,Commerce,3,2025
+STU01594,Computer Science,7,2024
+STU01595,Science,8,2025
+STU01596,Computer Science,4,2026
+STU01597,Management,7,2024
+STU01598,Science,4,2025
+STU01599,Arts,2,2024
+STU01600,Science,1,2023
+STU01601,Information Technology,2,2026
+STU01602,Science,8,2024
+STU01603,Science,4,2025
+STU01604,Information Technology,3,2025
+STU01605,Computer Science,4,2025
+STU01606,Arts,3,2025
+STU01607,Computer Science,7,2025
+STU01608,Management,8,2024
+STU01609,Information Technology,1,2025
+STU01610,Computer Science,6,2024
+STU01611,Science,3,2023
+STU01612,Computer Science,1,2025
+STU01613,Science,8,2026
+STU01614,Science,1,2025
+STU01615,Computer Science,2,2025
+STU01616,Information Technology,1,2026
+STU01617,Science,4,2023
+STU01618,Management,5,2022
+STU01619,Computer Science,3,2023
+STU01620,Arts,1,2025
+STU01621,Information Technology,1,2026
+STU01622,Computer Science,8,2024
+STU01623,Arts,7,2025
+STU01624,Computer Science,8,2022
+STU01625,Management,5,2025
+STU01626,Arts,5,2025
+STU01627,Management,7,2024
+STU01628,Management,5,2025
+STU01629,Commerce,4,2024
+STU01630,Computer Science,3,2024
+STU01631,Management,4,2025
+STU01632,Arts,1,2025
+STU01633,Computer Science,2,2023
+STU01634,Arts,6,2023
+STU01635,Commerce,7,2024
+STU01636,Management,1,2023
+STU01637,Computer Science,1,2023
+STU01638,Management,1,2023
+STU01639,Information Technology,7,2023
+STU01640,Information Technology,3,2024
+STU01641,Science,3,2024
+STU01642,Computer Science,1,2025
+STU01643,Commerce,8,2023
+STU01644,Management,4,2026
+STU01645,Computer Science,7,2024
+STU01646,Information Technology,6,2025
+STU01647,Commerce,2,2022
+STU01648,Management,7,2022
+STU01649,Arts,5,2024
+STU01650,Arts,5,2023
+STU01651,Information Technology,2,2024
+STU01652,Computer Science,7,2022
+STU01653,Computer Science,8,2024
+STU01654,Management,4,2025
+STU01655,Computer Science,1,2025
+STU01656,Information Technology,7,2023
+STU01657,Arts,8,2023
+STU01658,Arts,5,2024
+STU01659,Arts,5,2024
+STU01660,Information Technology,2,2025
+STU01661,Management,1,2023
+STU01662,Management,8,2025
+STU01663,Information Technology,4,2026
+STU01664,Management,3,2023
+STU01665,Management,6,2026
+STU01666,Commerce,1,2023
+STU01667,Science,1,2023
+STU01668,Science,2,2025
+STU01669,Management,4,2025
+STU01670,Science,3,2024
+STU01671,Science,2,2023
+STU01672,Management,3,2022
+STU01673,Information Technology,3,2026
+STU01674,Science,5,2026
+STU01675,Science,5,2026
+STU01676,Arts,8,2024
+STU01677,Computer Science,7,2026
+STU01678,Commerce,3,2024
+STU01679,Arts,8,2022
+STU01680,Management,5,2022
+STU01681,Arts,2,2023
+STU01682,Computer Science,3,2023
+STU01683,Computer Science,6,2026
+STU01684,Science,7,2023
+STU01685,Commerce,3,2025
+STU01686,Management,2,2023
+STU01687,Commerce,2,2025
+STU01688,Commerce,1,2024
+STU01689,Arts,6,2022
+STU01690,Computer Science,5,2024
+STU01691,Science,4,2022
+STU01692,Arts,6,2026
+STU01693,Management,7,2025
+STU01694,Commerce,7,2026
+STU01695,Computer Science,2,2026
+STU01696,Science,5,2023
+STU01697,Commerce,8,2025
+STU01698,Computer Science,7,2022
+STU01699,Commerce,3,2026
+STU01700,Arts,4,2025
+STU01701,Information Technology,8,2025
+STU01702,Information Technology,1,2026
+STU01703,Science,5,2026
+STU01704,Information Technology,1,2026
+STU01705,Arts,8,2022
+STU01706,Arts,1,2022
+STU01707,Arts,1,2026
+STU01708,Arts,3,2023
+STU01709,Information Technology,2,2024
+STU01710,Information Technology,4,2022
+STU01711,Commerce,3,2025
+STU01712,Commerce,3,2026
+STU01713,Arts,5,2026
+STU01714,Science,5,2024
+STU01715,Management,8,2025
+STU01716,Arts,4,2024
+STU01717,Management,5,2024
+STU01718,Commerce,6,2024
+STU01719,Commerce,2,2026
+STU01720,Management,6,2023
+STU01721,Computer Science,7,2024
+STU01722,Science,3,2025
+STU01723,Management,2,2024
+STU01724,Science,3,2022
+STU01725,Management,3,2023
+STU01726,Science,5,2025
+STU01727,Arts,7,2025
+STU01728,Management,5,2025
+STU01729,Commerce,2,2026
+STU01730,Computer Science,3,2025
+STU01731,Science,6,2024
+STU01732,Arts,3,2023
+STU01733,Science,5,2023
+STU01734,Arts,6,2026
+STU01735,Arts,3,2024
+STU01736,Science,6,2025
+STU01737,Management,4,2022
+STU01738,Computer Science,2,2022
+STU01739,Computer Science,3,2023
+STU01740,Information Technology,4,2022
+STU01741,Commerce,1,2025
+STU01742,Science,8,2025
+STU01743,Commerce,5,2024
+STU01744,Computer Science,1,2023
+STU01745,Information Technology,7,2024
+STU01746,Arts,7,2022
+STU01747,Arts,1,2024
+STU01748,Commerce,2,2022
+STU01749,Science,3,2022
+STU01750,Science,5,2022
+STU01751,Arts,6,2022
+STU01752,Arts,4,2024
+STU01753,Management,5,2024
+STU01754,Commerce,1,2025
+STU01755,Management,6,2024
+STU01756,Information Technology,8,2022
+STU01757,Commerce,5,2022
+STU01758,Management,4,2025
+STU01759,Management,3,2026
+STU01760,Management,8,2023
+STU01761,Commerce,1,2023
+STU01762,Commerce,3,2023
+STU01763,Computer Science,2,2023
+STU01764,Management,7,2023
+STU01765,Management,4,2024
+STU01766,Arts,8,2025
+STU01767,Management,6,2025
+STU01768,Commerce,5,2026
+STU01769,Computer Science,5,2023
+STU01770,Information Technology,2,2024
+STU01771,Commerce,5,2023
+STU01772,Commerce,6,2022
+STU01773,Commerce,8,2023
+STU01774,Commerce,5,2023
+STU01775,Science,8,2024
+STU01776,Computer Science,8,2022
+STU01777,Information Technology,5,2025
+STU01778,Computer Science,4,2026
+STU01779,Information Technology,2,2026
+STU01780,Science,3,2022
+STU01781,Computer Science,8,2022
+STU01782,Commerce,2,2026
+STU01783,Computer Science,4,2026
+STU01784,Arts,6,2024
+STU01785,Science,2,2023
+STU01786,Information Technology,8,2024
+STU01787,Information Technology,6,2024
+STU01788,Computer Science,1,2026
+STU01789,Commerce,2,2024
+STU01790,Science,6,2022
+STU01791,Management,7,2025
+STU01792,Arts,8,2025
+STU01793,Commerce,7,2023
+STU01794,Information Technology,1,2022
+STU01795,Commerce,6,2022
+STU01796,Information Technology,1,2026
+STU01797,Arts,1,2024
+STU01798,Information Technology,6,2024
+STU01799,Commerce,4,2026
+STU01800,Management,6,2022
+STU01801,Computer Science,7,2023
+STU01802,Commerce,1,2026
+STU01803,Commerce,5,2024
+STU01804,Information Technology,7,2022
+STU01805,Computer Science,4,2025
+STU01806,Computer Science,5,2022
+STU01807,Computer Science,4,2025
+STU01808,Commerce,8,2025
+STU01809,Computer Science,1,2026
+STU01810,Arts,8,2024
+STU01811,Information Technology,7,2023
+STU01812,Management,7,2026
+STU01813,Science,4,2024
+STU01814,Commerce,5,2025
+STU01815,Arts,3,2022
+STU01816,Computer Science,3,2025
+STU01817,Information Technology,8,2024
+STU01818,Information Technology,5,2023
+STU01819,Computer Science,6,2025
+STU01820,Information Technology,1,2022
+STU01821,Information Technology,7,2025
+STU01822,Science,6,2026
+STU01823,Information Technology,8,2024
+STU01824,Arts,2,2022
+STU01825,Science,5,2024
+STU01826,Arts,5,2024
+STU01827,Computer Science,5,2024
+STU01828,Arts,1,2023
+STU01829,Management,4,2025
+STU01830,Arts,3,2023
+STU01831,Commerce,5,2024
+STU01832,Arts,2,2024
+STU01833,Management,4,2025
+STU01834,Computer Science,5,2025
+STU01835,Commerce,1,2026
+STU01836,Computer Science,7,2025
+STU01837,Arts,6,2025
+STU01838,Information Technology,1,2026
+STU01839,Information Technology,1,2023
+STU01840,Management,7,2023
+STU01841,Commerce,3,2024
+STU01842,Computer Science,7,2024
+STU01843,Science,4,2025
+STU01844,Arts,3,2022
+STU01845,Science,3,2022
+STU01846,Management,6,2025
+STU01847,Commerce,1,2026
+STU01848,Management,4,2023
+STU01849,Management,3,2023
+STU01850,Computer Science,2,2024
+STU01851,Computer Science,3,2024
+STU01852,Information Technology,5,2022
+STU01853,Commerce,6,2024
+STU01854,Computer Science,1,2026
+STU01855,Computer Science,7,2025
+STU01856,Arts,8,2026
+STU01857,Commerce,6,2025
+STU01858,Management,8,2026
+STU01859,Management,4,2023
+STU01860,Science,7,2022
+STU01861,Science,6,2022
+STU01862,Information Technology,5,2026
+STU01863,Arts,2,2025
+STU01864,Commerce,5,2023
+STU01865,Arts,8,2026
+STU01866,Commerce,8,2023
+STU01867,Computer Science,4,2024
+STU01868,Science,2,2023
+STU01869,Computer Science,6,2022
+STU01870,Science,1,2023
+STU01871,Computer Science,2,2023
+STU01872,Information Technology,5,2024
+STU01873,Management,8,2022
+STU01874,Arts,3,2023
+STU01875,Commerce,4,2024
+STU01876,Computer Science,3,2023
+STU01877,Information Technology,4,2025
+STU01878,Arts,1,2025
+STU01879,Science,5,2026
+STU01880,Computer Science,5,2026
+STU01881,Commerce,3,2023
+STU01882,Information Technology,3,2025
+STU01883,Information Technology,7,2025
+STU01884,Arts,2,2024
+STU01885,Management,1,2025
+STU01886,Information Technology,1,2022
+STU01887,Management,8,2023
+STU01888,Commerce,3,2026
+STU01889,Computer Science,1,2026
+STU01890,Commerce,8,2022
+STU01891,Information Technology,2,2024
+STU01892,Information Technology,3,2023
+STU01893,Arts,1,2022
+STU01894,Science,6,2022
+STU01895,Computer Science,6,2024
+STU01896,Arts,7,2025
+STU01897,Management,3,2024
+STU01898,Arts,3,2023
+STU01899,Science,8,2025
+STU01900,Commerce,7,2025
+STU01901,Management,1,2026
+STU01902,Management,6,2023
+STU01903,Science,7,2023
+STU01904,Information Technology,5,2024
+STU01905,Information Technology,6,2024
+STU01906,Information Technology,1,2024
+STU01907,Information Technology,1,2026
+STU01908,Computer Science,1,2022
+STU01909,Computer Science,2,2024
+STU01910,Arts,8,2024
+STU01911,Computer Science,6,2023
+STU01912,Arts,7,2025
+STU01913,Computer Science,3,2026
+STU01914,Science,8,2024
+STU01915,Information Technology,2,2022
+STU01916,Management,8,2022
+STU01917,Information Technology,1,2024
+STU01918,Commerce,1,2025
+STU01919,Commerce,1,2023
+STU01920,Management,7,2023
+STU01921,Commerce,3,2026
+STU01922,Management,4,2022
+STU01923,Science,4,2022
+STU01924,Commerce,7,2022
+STU01925,Commerce,3,2026
+STU01926,Computer Science,1,2024
+STU01927,Commerce,4,2022
+STU01928,Computer Science,3,2023
+STU01929,Information Technology,6,2026
+STU01930,Arts,7,2025
+STU01931,Computer Science,1,2023
+STU01932,Commerce,7,2023
+STU01933,Arts,1,2022
+STU01934,Arts,5,2025
+STU01935,Computer Science,4,2022
+STU01936,Computer Science,3,2023
+STU01937,Commerce,4,2023
+STU01938,Management,3,2025
+STU01939,Arts,7,2025
+STU01940,Information Technology,8,2025
+STU01941,Computer Science,7,2023
+STU01942,Information Technology,4,2023
+STU01943,Arts,5,2023
+STU01944,Computer Science,4,2022
+STU01945,Commerce,7,2025
+STU01946,Computer Science,5,2024
+STU01947,Computer Science,4,2024
+STU01948,Arts,4,2026
+STU01949,Computer Science,4,2022
+STU01950,Information Technology,5,2026
+STU01951,Arts,6,2025
+STU01952,Management,4,2023
+STU01953,Computer Science,7,2025
+STU01954,Commerce,7,2025
+STU01955,Arts,4,2023
+STU01956,Commerce,8,2023
+STU01957,Management,2,2026
+STU01958,Management,8,2022
+STU01959,Management,3,2022
+STU01960,Information Technology,5,2025
+STU01961,Arts,3,2026
+STU01962,Arts,4,2024
+STU01963,Computer Science,3,2022
+STU01964,Science,6,2024
+STU01965,Science,1,2023
+STU01966,Science,7,2026
+STU01967,Commerce,8,2025
+STU01968,Commerce,5,2023
+STU01969,Arts,5,2025
+STU01970,Computer Science,6,2025
+STU01971,Science,2,2025
+STU01972,Arts,6,2023
+STU01973,Science,2,2024
+STU01974,Commerce,6,2022
+STU01975,Management,3,2024
+STU01976,Computer Science,6,2023
+STU01977,Arts,7,2024
+STU01978,Commerce,2,2026
+STU01979,Computer Science,5,2026
+STU01980,Science,4,2024
+STU01981,Management,3,2025
+STU01982,Management,5,2022
+STU01983,Computer Science,8,2024
+STU01984,Science,1,2025
+STU01985,Management,8,2025
+STU01986,Science,7,2026
+STU01987,Science,5,2024
+STU01988,Information Technology,5,2026
+STU01989,Information Technology,3,2026
+STU01990,Arts,2,2024
+STU01991,Management,5,2022
+STU01992,Commerce,7,2023
+STU01993,Information Technology,2,2025
+STU01994,Management,6,2024
+STU01995,Science,6,2026
+STU01996,Computer Science,7,2026
+STU01997,Management,3,2022
+STU01998,Arts,4,2026
+STU01999,Information Technology,4,2023
+STU02000,Information Technology,7,2026
+STU02001,Arts,8,2024
+STU02002,Computer Science,4,2024
+STU02003,Commerce,8,2022
+STU02004,Commerce,5,2022
+STU02005,Science,4,2024
+STU02006,Computer Science,1,2024
+STU02007,Commerce,5,2024
+STU02008,Computer Science,6,2022
+STU02009,Science,8,2024
+STU02010,Management,6,2022
+STU02011,Commerce,1,2022
+STU02012,Commerce,5,2024
+STU02013,Computer Science,6,2025
+STU02014,Arts,4,2025
+STU02015,Management,4,2026
+STU02016,Information Technology,7,2026
+STU02017,Commerce,5,2023
+STU02018,Science,6,2025
+STU02019,Science,4,2022
+STU02020,Commerce,3,2026
+STU02021,Information Technology,5,2023
+STU02022,Management,8,2025
+STU02023,Management,5,2026
+STU02024,Management,6,2025
+STU02025,Computer Science,1,2026
+STU02026,Commerce,8,2022
+STU02027,Management,2,2022
+STU02028,Arts,8,2025
+STU02029,Management,4,2024
+STU02030,Commerce,8,2022
+STU02031,Management,8,2025
+STU02032,Information Technology,7,2022
+STU02033,Computer Science,8,2026
+STU02034,Science,5,2022
+STU02035,Arts,7,2024
+STU02036,Arts,2,2026
+STU02037,Management,1,2024
+STU02038,Computer Science,5,2025
+STU02039,Arts,7,2025
+STU02040,Commerce,7,2026
+STU02041,Information Technology,5,2024
+STU02042,Arts,5,2026
+STU02043,Science,5,2024
+STU02044,Science,7,2026
+STU02045,Information Technology,7,2025
+STU02046,Arts,1,2022
+STU02047,Commerce,5,2025
+STU02048,Management,4,2026
+STU02049,Science,7,2022
+STU02050,Management,5,2026
+STU02051,Information Technology,8,2022
+STU02052,Information Technology,4,2026
+STU02053,Commerce,6,2025
+STU02054,Arts,1,2022
+STU02055,Science,8,2025
+STU02056,Commerce,2,2022
+STU02057,Science,4,2024
+STU02058,Science,7,2026
+STU02059,Commerce,8,2023
+STU02060,Commerce,4,2022
+STU02061,Arts,4,2024
+STU02062,Management,1,2023
+STU02063,Computer Science,8,2022
+STU02064,Science,1,2024
+STU02065,Management,1,2023
+STU02066,Management,4,2022
+STU02067,Science,1,2023
+STU02068,Arts,2,2022
+STU02069,Information Technology,6,2026
+STU02070,Commerce,6,2026
+STU02071,Information Technology,3,2023
+STU02072,Management,7,2026
+STU02073,Commerce,5,2024
+STU02074,Commerce,2,2026
+STU02075,Science,6,2022
+STU02076,Commerce,5,2023
+STU02077,Commerce,7,2025
+STU02078,Commerce,2,2023
+STU02079,Information Technology,2,2026
+STU02080,Computer Science,3,2024
+STU02081,Science,3,2024
+STU02082,Computer Science,8,2024
+STU02083,Information Technology,6,2025
+STU02084,Science,5,2022
+STU02085,Computer Science,5,2025
+STU02086,Management,8,2025
+STU02087,Science,4,2026
+STU02088,Management,2,2026
+STU02089,Information Technology,2,2025
+STU02090,Computer Science,3,2024
+STU02091,Arts,6,2024
+STU02092,Information Technology,4,2023
+STU02093,Science,4,2026
+STU02094,Information Technology,4,2023
+STU02095,Computer Science,8,2024
+STU02096,Science,8,2022
+STU02097,Arts,2,2023
+STU02098,Arts,1,2023
+STU02099,Science,2,2024
+STU02100,Information Technology,7,2024
+STU02101,Arts,4,2025
+STU02102,Science,7,2024
+STU02103,Information Technology,6,2022
+STU02104,Computer Science,5,2024
+STU02105,Arts,3,2022
+STU02106,Information Technology,3,2026
+STU02107,Science,2,2025
+STU02108,Computer Science,5,2023
+STU02109,Information Technology,3,2023
+STU02110,Information Technology,3,2022
+STU02111,Information Technology,1,2023
+STU02112,Science,7,2022
+STU02113,Arts,8,2026
+STU02114,Arts,4,2022
+STU02115,Science,5,2025
+STU02116,Information Technology,8,2024
+STU02117,Arts,5,2023
+STU02118,Management,5,2026
+STU02119,Management,4,2022
+STU02120,Science,5,2026
+STU02121,Science,5,2025
+STU02122,Arts,6,2025
+STU02123,Management,5,2026
+STU02124,Management,5,2024
+STU02125,Science,1,2023
+STU02126,Information Technology,8,2022
+STU02127,Information Technology,8,2026
+STU02128,Management,2,2024
+STU02129,Computer Science,3,2026
+STU02130,Information Technology,8,2023
+STU02131,Science,3,2026
+STU02132,Arts,7,2026
+STU02133,Management,7,2023
+STU02134,Commerce,7,2024
+STU02135,Commerce,1,2025
+STU02136,Science,4,2023
+STU02137,Management,5,2022
+STU02138,Computer Science,7,2023
+STU02139,Management,2,2024
+STU02140,Commerce,3,2022
+STU02141,Science,2,2023
+STU02142,Arts,7,2026
+STU02143,Arts,8,2022
+STU02144,Management,2,2022
+STU02145,Commerce,2,2024
+STU02146,Commerce,3,2022
+STU02147,Information Technology,8,2022
+STU02148,Arts,4,2022
+STU02149,Arts,3,2022
+STU02150,Arts,3,2026
+STU02151,Information Technology,5,2022
+STU02152,Information Technology,4,2024
+STU02153,Arts,2,2025
+STU02154,Management,7,2025
+STU02155,Science,4,2025
+STU02156,Commerce,3,2023
+STU02157,Commerce,6,2026
+STU02158,Management,6,2022
+STU02159,Science,2,2022
+STU02160,Commerce,1,2026
+STU02161,Science,1,2022
+STU02162,Information Technology,7,2022
+STU02163,Commerce,6,2022
+STU02164,Arts,7,2022
+STU02165,Arts,6,2022
+STU02166,Arts,4,2024
+STU02167,Information Technology,5,2025
+STU02168,Arts,6,2022
+STU02169,Arts,4,2026
+STU02170,Arts,8,2022
+STU02171,Computer Science,8,2025
+STU02172,Science,7,2026
+STU02173,Arts,8,2024
+STU02174,Science,4,2024
+STU02175,Information Technology,1,2022
+STU02176,Science,4,2023
+STU02177,Computer Science,6,2026
+STU02178,Commerce,7,2023
+STU02179,Management,4,2022
+STU02180,Commerce,3,2025
+STU02181,Science,4,2025
+STU02182,Information Technology,7,2022
+STU02183,Management,1,2022
+STU02184,Management,3,2022
+STU02185,Management,2,2022
+STU02186,Information Technology,7,2025
+STU02187,Information Technology,4,2022
+STU02188,Information Technology,1,2025
+STU02189,Commerce,3,2022
+STU02190,Management,1,2026
+STU02191,Commerce,4,2025
+STU02192,Commerce,8,2023
+STU02193,Information Technology,5,2024
+STU02194,Information Technology,7,2022
+STU02195,Management,6,2022
+STU02196,Science,8,2024
+STU02197,Information Technology,3,2022
+STU02198,Arts,8,2025
+STU02199,Management,2,2023
+STU02200,Information Technology,4,2022
+STU02201,Commerce,6,2024
+STU02202,Computer Science,3,2024
+STU02203,Computer Science,3,2025
+STU02204,Commerce,2,2022
+STU02205,Commerce,1,2024
+STU02206,Science,5,2026
+STU02207,Computer Science,8,2023
+STU02208,Arts,2,2026
+STU02209,Information Technology,4,2025
+STU02210,Computer Science,8,2024
+STU02211,Science,7,2026
+STU02212,Science,1,2026
+STU02213,Management,5,2023
+STU02214,Computer Science,2,2026
+STU02215,Computer Science,2,2022
+STU02216,Commerce,2,2022
+STU02217,Commerce,5,2022
+STU02218,Arts,2,2023
+STU02219,Information Technology,3,2026
+STU02220,Information Technology,2,2025
+STU02221,Arts,3,2025
+STU02222,Computer Science,6,2022
+STU02223,Computer Science,4,2024
+STU02224,Commerce,3,2023
+STU02225,Commerce,5,2024
+STU02226,Management,5,2023
+STU02227,Arts,1,2023
+STU02228,Arts,8,2026
+STU02229,Information Technology,8,2024
+STU02230,Arts,5,2024
+STU02231,Management,5,2022
+STU02232,Computer Science,6,2025
+STU02233,Arts,4,2024
+STU02234,Computer Science,3,2023
+STU02235,Management,3,2025
+STU02236,Science,2,2022
+STU02237,Information Technology,7,2024
+STU02238,Information Technology,3,2026
+STU02239,Commerce,3,2024
+STU02240,Arts,8,2022
+STU02241,Information Technology,5,2023
+STU02242,Management,5,2022
+STU02243,Commerce,2,2024
+STU02244,Computer Science,3,2023
+STU02245,Science,6,2022
+STU02246,Science,4,2025
+STU02247,Management,2,2022
+STU02248,Information Technology,7,2023
+STU02249,Computer Science,4,2026
+STU02250,Commerce,6,2022
+STU02251,Management,3,2023
+STU02252,Management,5,2023
+STU02253,Information Technology,7,2024
+STU02254,Management,8,2023
+STU02255,Information Technology,2,2026
+STU02256,Science,6,2022
+STU02257,Science,8,2026
+STU02258,Management,6,2024
+STU02259,Computer Science,2,2022
+STU02260,Arts,2,2022
+STU02261,Computer Science,2,2022
+STU02262,Arts,1,2023
+STU02263,Computer Science,7,2023
+STU02264,Management,8,2025
+STU02265,Computer Science,5,2023
+STU02266,Computer Science,5,2025
+STU02267,Science,7,2023
+STU02268,Science,4,2023
+STU02269,Computer Science,4,2023
+STU02270,Arts,5,2023
+STU02271,Information Technology,3,2026
+STU02272,Information Technology,1,2023
+STU02273,Information Technology,5,2023
+STU02274,Commerce,7,2026
+STU02275,Information Technology,1,2025
+STU02276,Commerce,2,2022
+STU02277,Information Technology,3,2026
+STU02278,Computer Science,7,2022
+STU02279,Commerce,5,2022
+STU02280,Science,5,2024
+STU02281,Science,6,2025
+STU02282,Commerce,3,2022
+STU02283,Information Technology,6,2025
+STU02284,Science,1,2022
+STU02285,Science,1,2025
+STU02286,Science,7,2022
+STU02287,Arts,6,2024
+STU02288,Science,2,2025
+STU02289,Arts,4,2023
+STU02290,Commerce,1,2025
+STU02291,Commerce,6,2025
+STU02292,Information Technology,7,2025
+STU02293,Information Technology,3,2023
+STU02294,Science,3,2025
+STU02295,Science,2,2025
+STU02296,Science,4,2023
+STU02297,Information Technology,3,2025
+STU02298,Commerce,2,2026
+STU02299,Information Technology,4,2026
+STU02300,Arts,7,2025
+STU02301,Information Technology,7,2025
+STU02302,Computer Science,3,2026
+STU02303,Management,8,2023
+STU02304,Arts,2,2025
+STU02305,Arts,8,2022
+STU02306,Computer Science,3,2023
+STU02307,Information Technology,5,2026
+STU02308,Computer Science,2,2023
+STU02309,Information Technology,7,2026
+STU02310,Management,3,2024
+STU02311,Information Technology,7,2023
+STU02312,Computer Science,1,2022
+STU02313,Management,5,2024
+STU02314,Computer Science,2,2024
+STU02315,Information Technology,8,2024
+STU02316,Computer Science,4,2022
+STU02317,Computer Science,6,2023
+STU02318,Commerce,8,2022
+STU02319,Arts,5,2023
+STU02320,Science,1,2026
+STU02321,Computer Science,2,2022
+STU02322,Computer Science,2,2025
+STU02323,Commerce,8,2022
+STU02324,Management,8,2024
+STU02325,Science,4,2026
+STU02326,Science,8,2023
+STU02327,Commerce,2,2022
+STU02328,Information Technology,6,2024
+STU02329,Computer Science,4,2023
+STU02330,Computer Science,2,2026
+STU02331,Computer Science,3,2026
+STU02332,Arts,4,2025
+STU02333,Information Technology,3,2025
+STU02334,Science,2,2025
+STU02335,Management,3,2025
+STU02336,Management,2,2024
+STU02337,Commerce,8,2026
+STU02338,Science,4,2023
+STU02339,Computer Science,1,2022
+STU02340,Computer Science,5,2025
+STU02341,Commerce,8,2025
+STU02342,Commerce,3,2026
+STU02343,Management,7,2023
+STU02344,Science,5,2024
+STU02345,Management,6,2024
+STU02346,Information Technology,3,2023
+STU02347,Information Technology,1,2025
+STU02348,Science,3,2024
+STU02349,Information Technology,8,2025
+STU02350,Management,7,2024
+STU02351,Management,7,2023
+STU02352,Science,8,2026
+STU02353,Science,3,2024
+STU02354,Commerce,3,2025
+STU02355,Information Technology,8,2024
+STU02356,Commerce,5,2023
+STU02357,Commerce,3,2026
+STU02358,Information Technology,3,2023
+STU02359,Management,8,2026
+STU02360,Information Technology,1,2024
+STU02361,Management,1,2022
+STU02362,Science,6,2022
+STU02363,Arts,1,2026
+STU02364,Computer Science,2,2024
+STU02365,Science,8,2023
+STU02366,Computer Science,4,2026
+STU02367,Commerce,6,2025
+STU02368,Information Technology,4,2025
+STU02369,Computer Science,1,2025
+STU02370,Information Technology,2,2022
+STU02371,Computer Science,7,2022
+STU02372,Science,1,2025
+STU02373,Computer Science,5,2022
+STU02374,Commerce,3,2025
+STU02375,Science,3,2022
+STU02376,Arts,8,2023
+STU02377,Arts,5,2025
+STU02378,Computer Science,5,2025
+STU02379,Arts,3,2025
+STU02380,Management,4,2025
+STU02381,Information Technology,6,2022
+STU02382,Commerce,1,2026
+STU02383,Arts,2,2023
+STU02384,Commerce,5,2022
+STU02385,Information Technology,5,2026
+STU02386,Arts,1,2022
+STU02387,Arts,7,2024
+STU02388,Arts,5,2024
+STU02389,Arts,2,2025
+STU02390,Arts,7,2022
+STU02391,Commerce,8,2022
+STU02392,Information Technology,4,2024
+STU02393,Management,3,2024
+STU02394,Information Technology,3,2025
+STU02395,Commerce,5,2025
+STU02396,Management,1,2022
+STU02397,Arts,4,2026
+STU02398,Information Technology,1,2024
+STU02399,Information Technology,1,2026
+STU02400,Science,4,2026
+STU02401,Computer Science,6,2022
+STU02402,Management,8,2024
+STU02403,Science,1,2024
+STU02404,Management,2,2024
+STU02405,Commerce,4,2023
+STU02406,Science,5,2024
+STU02407,Commerce,8,2024
+STU02408,Science,6,2022
+STU02409,Commerce,5,2023
+STU02410,Computer Science,1,2022
+STU02411,Management,1,2026
+STU02412,Computer Science,2,2025
+STU02413,Arts,6,2023
+STU02414,Management,3,2023
+STU02415,Commerce,2,2022
+STU02416,Commerce,6,2023
+STU02417,Management,7,2026
+STU02418,Information Technology,4,2022
+STU02419,Information Technology,8,2022
+STU02420,Commerce,6,2026
+STU02421,Information Technology,6,2024
+STU02422,Science,7,2022
+STU02423,Computer Science,2,2024
+STU02424,Science,7,2025
+STU02425,Commerce,8,2023
+STU02426,Management,8,2023
+STU02427,Computer Science,5,2025
+STU02428,Commerce,7,2024
+STU02429,Science,8,2026
+STU02430,Information Technology,7,2023
+STU02431,Computer Science,8,2023
+STU02432,Management,7,2022
+STU02433,Computer Science,4,2025
+STU02434,Information Technology,6,2024
+STU02435,Commerce,4,2023
+STU02436,Management,7,2025
+STU02437,Management,7,2023
+STU02438,Science,8,2022
+STU02439,Arts,5,2024
+STU02440,Computer Science,4,2024
+STU02441,Commerce,2,2024
+STU02442,Computer Science,6,2024
+STU02443,Computer Science,5,2026
+STU02444,Information Technology,5,2023
+STU02445,Management,6,2023
+STU02446,Arts,7,2024
+STU02447,Science,2,2022
+STU02448,Management,4,2022
+STU02449,Science,6,2024
+STU02450,Information Technology,7,2024
+STU02451,Arts,7,2025
+STU02452,Arts,7,2022
+STU02453,Computer Science,7,2026
+STU02454,Commerce,8,2024
+STU02455,Science,5,2022
+STU02456,Commerce,2,2023
+STU02457,Arts,5,2023
+STU02458,Arts,6,2024
+STU02459,Commerce,1,2024
+STU02460,Computer Science,7,2024
+STU02461,Commerce,5,2024
+STU02462,Information Technology,8,2026
+STU02463,Commerce,2,2026
+STU02464,Management,8,2024
+STU02465,Commerce,4,2026
+STU02466,Information Technology,5,2026
+STU02467,Information Technology,6,2026
+STU02468,Science,5,2023
+STU02469,Computer Science,8,2024
+STU02470,Information Technology,2,2023
+STU02471,Arts,6,2022
+STU02472,Computer Science,8,2022
+STU02473,Commerce,2,2025
+STU02474,Information Technology,3,2024
+STU02475,Computer Science,4,2026
+STU02476,Commerce,6,2025
+STU02477,Management,8,2022
+STU02478,Information Technology,7,2026
+STU02479,Computer Science,7,2024
+STU02480,Computer Science,4,2024
+STU02481,Management,6,2026
+STU02482,Arts,2,2025
+STU02483,Information Technology,4,2022
+STU02484,Information Technology,2,2022
+STU02485,Commerce,1,2024
+STU02486,Commerce,7,2022
+STU02487,Information Technology,7,2022
+STU02488,Computer Science,5,2025
+STU02489,Management,1,2022
+STU02490,Commerce,1,2022
+STU02491,Commerce,1,2024
+STU02492,Information Technology,6,2022
+STU02493,Arts,2,2023
+STU02494,Management,3,2026
+STU02495,Commerce,7,2025
+STU02496,Information Technology,8,2026
+STU02497,Science,7,2023
+STU02498,Arts,3,2025
+STU02499,Computer Science,5,2023
+STU02500,Arts,2,2023
+STU02501,Science,7,2022
+STU02502,Computer Science,1,2026
+STU02503,Science,6,2022
+STU02504,Computer Science,5,2023
+STU02505,Computer Science,7,2024
+STU02506,Computer Science,4,2024
+STU02507,Commerce,2,2023
+STU02508,Management,7,2023
+STU02509,Commerce,6,2023
+STU02510,Computer Science,4,2026
+STU02511,Information Technology,3,2024
+STU02512,Arts,3,2026
+STU02513,Arts,4,2026
+STU02514,Science,3,2025
+STU02515,Computer Science,3,2026
+STU02516,Science,3,2022
+STU02517,Science,1,2026
+STU02518,Management,8,2024
+STU02519,Computer Science,2,2025
+STU02520,Arts,2,2023
+STU02521,Commerce,2,2022
+STU02522,Computer Science,8,2026
+STU02523,Information Technology,4,2024
+STU02524,Commerce,3,2022
+STU02525,Computer Science,4,2025
+STU02526,Information Technology,1,2022
+STU02527,Commerce,3,2024
+STU02528,Arts,2,2025
+STU02529,Computer Science,7,2025
+STU02530,Management,1,2024
+STU02531,Arts,4,2023
+STU02532,Science,7,2026
+STU02533,Arts,7,2022
+STU02534,Information Technology,5,2022
+STU02535,Science,2,2022
+STU02536,Arts,3,2026
+STU02537,Information Technology,2,2024
+STU02538,Commerce,6,2022
+STU02539,Management,3,2022
+STU02540,Commerce,6,2022
+STU02541,Information Technology,6,2026
+STU02542,Arts,8,2024
+STU02543,Arts,3,2022
+STU02544,Commerce,8,2023
+STU02545,Science,4,2025
+STU02546,Commerce,6,2024
+STU02547,Science,6,2026
+STU02548,Management,7,2022
+STU02549,Commerce,4,2022
+STU02550,Computer Science,7,2022
+STU02551,Management,3,2023
+STU02552,Information Technology,4,2025
+STU02553,Information Technology,4,2025
+STU02554,Information Technology,6,2023
+STU02555,Arts,5,2025
+STU02556,Computer Science,1,2025
+STU02557,Science,7,2022
+STU02558,Arts,7,2025
+STU02559,Computer Science,1,2024
+STU02560,Management,8,2022
+STU02561,Management,6,2023
+STU02562,Commerce,1,2025
+STU02563,Science,4,2025
+STU02564,Commerce,7,2023
+STU02565,Commerce,3,2025
+STU02566,Commerce,8,2023
+STU02567,Science,4,2024
+STU02568,Management,2,2022
+STU02569,Commerce,3,2026
+STU02570,Arts,5,2026
+STU02571,Science,6,2022
+STU02572,Arts,8,2024
+STU02573,Science,2,2025
+STU02574,Commerce,8,2024
+STU02575,Science,5,2023
+STU02576,Information Technology,2,2026
+STU02577,Information Technology,8,2023
+STU02578,Commerce,3,2023
+STU02579,Arts,5,2023
+STU02580,Management,6,2026
+STU02581,Commerce,1,2024
+STU02582,Commerce,2,2025
+STU02583,Information Technology,6,2026
+STU02584,Management,3,2026
+STU02585,Commerce,1,2026
+STU02586,Management,1,2026
+STU02587,Commerce,7,2026
+STU02588,Information Technology,2,2026
+STU02589,Arts,1,2025
+STU02590,Commerce,5,2022
+STU02591,Computer Science,1,2022
+STU02592,Commerce,6,2025
+STU02593,Management,5,2023
+STU02594,Computer Science,6,2026
+STU02595,Information Technology,4,2026
+STU02596,Computer Science,7,2025
+STU02597,Management,6,2025
+STU02598,Science,4,2023
+STU02599,Arts,1,2024
+STU02600,Commerce,3,2026
+STU02601,Arts,2,2026
+STU02602,Information Technology,1,2023
+STU02603,Science,3,2026
+STU02604,Management,2,2024
+STU02605,Science,1,2026
+STU02606,Science,3,2024
+STU02607,Management,5,2025
+STU02608,Information Technology,2,2022
+STU02609,Management,3,2023
+STU02610,Science,1,2025
+STU02611,Arts,1,2026
+STU02612,Arts,2,2022
+STU02613,Information Technology,4,2022
+STU02614,Management,6,2025
+STU02615,Computer Science,7,2024
+STU02616,Science,6,2026
+STU02617,Arts,5,2022
+STU02618,Computer Science,8,2023
+STU02619,Management,3,2022
+STU02620,Arts,7,2025
+STU02621,Arts,8,2026
+STU02622,Commerce,5,2022
+STU02623,Computer Science,7,2023
+STU02624,Arts,2,2026
+STU02625,Arts,8,2022
+STU02626,Management,5,2026
+STU02627,Arts,2,2026
+STU02628,Computer Science,1,2022
+STU02629,Management,6,2022
+STU02630,Computer Science,4,2025
+STU02631,Arts,3,2022
+STU02632,Science,4,2024
+STU02633,Arts,8,2022
+STU02634,Management,4,2024
+STU02635,Computer Science,1,2023
+STU02636,Computer Science,3,2025
+STU02637,Commerce,2,2026
+STU02638,Science,6,2024
+STU02639,Computer Science,7,2025
+STU02640,Arts,7,2025
+STU02641,Information Technology,6,2026
+STU02642,Commerce,7,2023
+STU02643,Information Technology,4,2023
+STU02644,Commerce,6,2023
+STU02645,Commerce,1,2025
+STU02646,Computer Science,5,2026
+STU02647,Management,5,2023
+STU02648,Science,1,2022
+STU02649,Arts,5,2025
+STU02650,Information Technology,6,2024
+STU02651,Arts,3,2023
+STU02652,Arts,5,2022
+STU02653,Arts,3,2026
+STU02654,Commerce,3,2026
+STU02655,Arts,2,2025
+STU02656,Management,3,2024
+STU02657,Computer Science,7,2023
+STU02658,Information Technology,8,2024
+STU02659,Science,6,2022
+STU02660,Computer Science,5,2023
+STU02661,Commerce,5,2024
+STU02662,Science,4,2024
+STU02663,Computer Science,4,2022
+STU02664,Commerce,5,2026
+STU02665,Information Technology,7,2023
+STU02666,Management,4,2024
+STU02667,Information Technology,5,2024
+STU02668,Arts,4,2024
+STU02669,Computer Science,3,2026
+STU02670,Arts,3,2025
+STU02671,Science,1,2026
+STU02672,Arts,4,2023
+STU02673,Arts,6,2023
+STU02674,Information Technology,6,2024
+STU02675,Arts,8,2024
+STU02676,Management,1,2023
+STU02677,Arts,7,2024
+STU02678,Arts,7,2022
+STU02679,Management,4,2024
+STU02680,Commerce,3,2025
+STU02681,Computer Science,3,2024
+STU02682,Computer Science,6,2026
+STU02683,Commerce,7,2026
+STU02684,Science,6,2026
+STU02685,Management,5,2022
+STU02686,Commerce,6,2026
+STU02687,Information Technology,1,2023
+STU02688,Management,5,2024
+STU02689,Management,1,2024
+STU02690,Arts,8,2023
+STU02691,Science,8,2026
+STU02692,Management,5,2025
+STU02693,Arts,3,2026
+STU02694,Commerce,6,2026
+STU02695,Arts,6,2024
+STU02696,Commerce,6,2025
+STU02697,Computer Science,5,2024
+STU02698,Commerce,2,2024
+STU02699,Computer Science,1,2025
+STU02700,Computer Science,3,2025
+STU02701,Arts,5,2026
+STU02702,Science,4,2025
+STU02703,Information Technology,5,2025
+STU02704,Arts,3,2026
+STU02705,Computer Science,8,2022
+STU02706,Information Technology,3,2025
+STU02707,Science,7,2023
+STU02708,Information Technology,4,2024
+STU02709,Science,4,2025
+STU02710,Arts,5,2023
+STU02711,Computer Science,3,2026
+STU02712,Computer Science,2,2024
+STU02713,Arts,4,2023
+STU02714,Management,7,2023
+STU02715,Management,2,2024
+STU02716,Commerce,4,2026
+STU02717,Commerce,6,2022
+STU02718,Science,6,2024
+STU02719,Management,4,2026
+STU02720,Computer Science,1,2024
+STU02721,Management,1,2024
+STU02722,Science,4,2023
+STU02723,Computer Science,7,2022
+STU02724,Commerce,1,2025
+STU02725,Science,8,2026
+STU02726,Management,6,2024
+STU02727,Computer Science,1,2024
+STU02728,Computer Science,3,2022
+STU02729,Management,2,2026
+STU02730,Commerce,8,2026
+STU02731,Arts,5,2026
+STU02732,Management,3,2023
+STU02733,Arts,3,2025
+STU02734,Information Technology,5,2024
+STU02735,Commerce,1,2023
+STU02736,Computer Science,3,2023
+STU02737,Management,2,2023
+STU02738,Information Technology,5,2024
+STU02739,Commerce,6,2022
+STU02740,Commerce,4,2025
+STU02741,Information Technology,2,2024
+STU02742,Computer Science,3,2026
+STU02743,Management,7,2023
+STU02744,Arts,2,2022
+STU02745,Information Technology,2,2023
+STU02746,Commerce,1,2026
+STU02747,Information Technology,7,2023
+STU02748,Science,1,2025
+STU02749,Commerce,5,2026
+STU02750,Arts,8,2023
+STU02751,Information Technology,6,2025
+STU02752,Computer Science,4,2023
+STU02753,Management,2,2023
+STU02754,Management,1,2023
+STU02755,Arts,2,2025
+STU02756,Arts,8,2026
+STU02757,Arts,2,2023
+STU02758,Management,1,2023
+STU02759,Commerce,7,2026
+STU02760,Commerce,4,2024
+STU02761,Computer Science,3,2024
+STU02762,Commerce,6,2025
+STU02763,Commerce,5,2022
+STU02764,Computer Science,8,2026
+STU02765,Information Technology,4,2023
+STU02766,Management,6,2025
+STU02767,Commerce,8,2024
+STU02768,Arts,4,2025
+STU02769,Commerce,3,2025
+STU02770,Arts,8,2022
+STU02771,Management,2,2022
+STU02772,Computer Science,1,2026
+STU02773,Information Technology,5,2024
+STU02774,Science,8,2023
+STU02775,Management,1,2022
+STU02776,Information Technology,7,2022
+STU02777,Management,7,2026
+STU02778,Arts,8,2026
+STU02779,Commerce,4,2023
+STU02780,Computer Science,3,2023
+STU02781,Information Technology,5,2024
+STU02782,Arts,2,2022
+STU02783,Science,7,2024
+STU02784,Arts,6,2025
+STU02785,Arts,4,2026
+STU02786,Computer Science,5,2023
+STU02787,Information Technology,6,2022
+STU02788,Computer Science,5,2022
+STU02789,Computer Science,7,2023
+STU02790,Arts,8,2025
+STU02791,Arts,8,2022
+STU02792,Computer Science,5,2025
+STU02793,Science,6,2024
+STU02794,Management,3,2025
+STU02795,Computer Science,1,2024
+STU02796,Arts,4,2022
+STU02797,Arts,7,2022
+STU02798,Management,2,2024
+STU02799,Science,5,2024
+STU02800,Commerce,2,2026
+STU02801,Science,4,2026
+STU02802,Commerce,2,2022
+STU02803,Arts,6,2023
+STU02804,Computer Science,7,2023
+STU02805,Information Technology,7,2022
+STU02806,Arts,6,2022
+STU02807,Information Technology,2,2022
+STU02808,Information Technology,5,2024
+STU02809,Science,1,2022
+STU02810,Information Technology,3,2022
+STU02811,Management,5,2022
+STU02812,Information Technology,6,2025
+STU02813,Information Technology,1,2025
+STU02814,Arts,7,2026
+STU02815,Information Technology,4,2022
+STU02816,Computer Science,8,2023
+STU02817,Science,5,2024
+STU02818,Arts,5,2025
+STU02819,Computer Science,6,2022
+STU02820,Science,7,2023
+STU02821,Management,2,2024
+STU02822,Science,5,2022
+STU02823,Computer Science,1,2023
+STU02824,Arts,4,2025
+STU02825,Management,7,2024
+STU02826,Arts,7,2024
+STU02827,Commerce,3,2024
+STU02828,Arts,4,2026
+STU02829,Management,5,2024
+STU02830,Computer Science,4,2024
+STU02831,Arts,2,2026
+STU02832,Science,3,2022
+STU02833,Information Technology,4,2022
+STU02834,Management,5,2024
+STU02835,Commerce,8,2023
+STU02836,Management,5,2023
+STU02837,Arts,4,2022
+STU02838,Arts,6,2026
+STU02839,Information Technology,7,2025
+STU02840,Arts,4,2025
+STU02841,Commerce,4,2022
+STU02842,Science,2,2023
+STU02843,Science,7,2025
+STU02844,Commerce,7,2024
+STU02845,Commerce,2,2025
+STU02846,Commerce,3,2025
+STU02847,Arts,3,2024
+STU02848,Commerce,8,2025
+STU02849,Information Technology,1,2023
+STU02850,Commerce,2,2022
+STU02851,Information Technology,3,2026
+STU02852,Commerce,5,2022
+STU02853,Computer Science,2,2023
+STU02854,Computer Science,5,2022
+STU02855,Science,6,2023
+STU02856,Computer Science,7,2023
+STU02857,Management,1,2022
+STU02858,Science,2,2024
+STU02859,Science,1,2026
+STU02860,Commerce,8,2022
+STU02861,Information Technology,6,2026
+STU02862,Arts,5,2024
+STU02863,Arts,7,2024
+STU02864,Management,5,2024
+STU02865,Computer Science,2,2023
+STU02866,Computer Science,5,2022
+STU02867,Information Technology,6,2024
+STU02868,Computer Science,1,2026
+STU02869,Arts,5,2024
+STU02870,Information Technology,4,2024
+STU02871,Information Technology,1,2025
+STU02872,Arts,3,2023
+STU02873,Science,4,2022
+STU02874,Information Technology,3,2024
+STU02875,Commerce,3,2026
+STU02876,Management,6,2023
+STU02877,Management,4,2026
+STU02878,Arts,4,2026
+STU02879,Arts,7,2023
+STU02880,Arts,1,2024
+STU02881,Computer Science,3,2025
+STU02882,Information Technology,1,2024
+STU02883,Management,8,2025
+STU02884,Computer Science,2,2026
+STU02885,Commerce,7,2025
+STU02886,Computer Science,2,2026
+STU02887,Arts,3,2026
+STU02888,Computer Science,5,2026
+STU02889,Computer Science,7,2026
+STU02890,Information Technology,2,2023
+STU02891,Computer Science,2,2022
+STU02892,Management,8,2022
+STU02893,Commerce,3,2023
+STU02894,Arts,2,2025
+STU02895,Information Technology,6,2024
+STU02896,Management,1,2024
+STU02897,Management,7,2022
+STU02898,Management,8,2025
+STU02899,Science,7,2023
+STU02900,Information Technology,3,2025
+STU02901,Management,1,2022
+STU02902,Science,4,2023
+STU02903,Arts,3,2022
+STU02904,Management,8,2023
+STU02905,Management,6,2026
+STU02906,Arts,8,2024
+STU02907,Management,7,2024
+STU02908,Arts,6,2023
+STU02909,Computer Science,1,2023
+STU02910,Commerce,1,2025
+STU02911,Computer Science,1,2026
+STU02912,Computer Science,5,2025
+STU02913,Commerce,2,2025
+STU02914,Information Technology,8,2024
+STU02915,Commerce,2,2022
+STU02916,Commerce,8,2025
+STU02917,Management,6,2026
+STU02918,Arts,1,2024
+STU02919,Arts,1,2022
+STU02920,Commerce,4,2025
+STU02921,Information Technology,3,2026
+STU02922,Science,3,2023
+STU02923,Computer Science,5,2022
+STU02924,Management,2,2025
+STU02925,Commerce,2,2023
+STU02926,Information Technology,6,2025
+STU02927,Management,8,2025
+STU02928,Information Technology,3,2023
+STU02929,Information Technology,8,2022
+STU02930,Management,3,2024
+STU02931,Information Technology,3,2024
+STU02932,Science,1,2026
+STU02933,Computer Science,4,2023
+STU02934,Commerce,4,2023
+STU02935,Science,6,2026
+STU02936,Information Technology,2,2025
+STU02937,Science,2,2025
+STU02938,Science,4,2026
+STU02939,Arts,1,2025
+STU02940,Information Technology,2,2026
+STU02941,Science,6,2025
+STU02942,Arts,8,2024
+STU02943,Science,5,2022
+STU02944,Information Technology,2,2025
+STU02945,Science,8,2025
+STU02946,Computer Science,5,2026
+STU02947,Management,6,2025
+STU02948,Commerce,2,2024
+STU02949,Management,5,2024
+STU02950,Management,1,2022
+STU02951,Computer Science,6,2022
+STU02952,Management,2,2022
+STU02953,Arts,8,2026
+STU02954,Commerce,1,2025
+STU02955,Information Technology,6,2023
+STU02956,Arts,2,2024
+STU02957,Computer Science,6,2024
+STU02958,Commerce,4,2023
+STU02959,Management,8,2024
+STU02960,Commerce,6,2023
+STU02961,Arts,3,2025
+STU02962,Commerce,1,2025
+STU02963,Arts,5,2022
+STU02964,Computer Science,4,2024
+STU02965,Science,1,2026
+STU02966,Management,5,2026
+STU02967,Information Technology,2,2025
+STU02968,Information Technology,2,2025
+STU02969,Science,1,2022
+STU02970,Management,3,2026
+STU02971,Management,2,2025
+STU02972,Computer Science,1,2026
+STU02973,Management,4,2026
+STU02974,Arts,2,2023
+STU02975,Computer Science,2,2022
+STU02976,Commerce,4,2025
+STU02977,Commerce,1,2024
+STU02978,Arts,8,2022
+STU02979,Information Technology,4,2023
+STU02980,Commerce,8,2026
+STU02981,Science,8,2023
+STU02982,Computer Science,8,2023
+STU02983,Science,5,2025
+STU02984,Science,4,2025
+STU02985,Science,6,2023
+STU02986,Management,1,2026
+STU02987,Science,7,2024
+STU02988,Science,3,2022
+STU02989,Arts,1,2023
+STU02990,Commerce,2,2026
+STU02991,Commerce,2,2022
+STU02992,Management,1,2022
+STU02993,Information Technology,6,2025
+STU02994,Arts,1,2024
+STU02995,Science,7,2023
+STU02996,Management,4,2024
+STU02997,Information Technology,6,2022
+STU02998,Commerce,3,2023
+STU02999,Commerce,2,2023
+STU03000,Management,2,2024
+STU03001,Science,6,2025
+STU03002,Science,6,2026
+STU03003,Arts,3,2022
+STU03004,Arts,3,2023
+STU03005,Science,8,2023
+STU03006,Commerce,7,2024
+STU03007,Management,4,2024
+STU03008,Commerce,2,2026
+STU03009,Management,3,2026
+STU03010,Science,5,2025
+STU03011,Commerce,5,2022
+STU03012,Management,2,2022
+STU03013,Computer Science,1,2026
+STU03014,Science,4,2026
+STU03015,Commerce,7,2023
+STU03016,Commerce,2,2022
+STU03017,Management,4,2025
+STU03018,Information Technology,2,2024
+STU03019,Management,2,2026
+STU03020,Science,5,2024
+STU03021,Commerce,3,2025
+STU03022,Computer Science,3,2025
+STU03023,Commerce,8,2022
+STU03024,Information Technology,2,2022
+STU03025,Commerce,2,2025
+STU03026,Management,8,2022
+STU03027,Computer Science,5,2023
+STU03028,Science,1,2025
+STU03029,Information Technology,4,2023
+STU03030,Arts,5,2022
+STU03031,Science,3,2022
+STU03032,Information Technology,5,2024
+STU03033,Management,6,2025
+STU03034,Computer Science,3,2025
+STU03035,Computer Science,7,2026
+STU03036,Arts,4,2025
+STU03037,Science,8,2025
+STU03038,Computer Science,1,2023
+STU03039,Information Technology,3,2023
+STU03040,Information Technology,6,2023
+STU03041,Commerce,8,2022
+STU03042,Information Technology,2,2026
+STU03043,Information Technology,8,2023
+STU03044,Management,2,2024
+STU03045,Information Technology,4,2023
+STU03046,Arts,3,2022
+STU03047,Science,4,2026
+STU03048,Science,8,2023
+STU03049,Information Technology,6,2022
+STU03050,Science,7,2023
+STU03051,Arts,3,2022
+STU03052,Information Technology,8,2026
+STU03053,Science,4,2022
+STU03054,Commerce,6,2023
+STU03055,Science,6,2023
+STU03056,Commerce,6,2022
+STU03057,Science,5,2022
+STU03058,Computer Science,4,2024
+STU03059,Commerce,6,2023
+STU03060,Information Technology,8,2022
+STU03061,Information Technology,4,2023
+STU03062,Information Technology,5,2023
+STU03063,Commerce,2,2024
+STU03064,Computer Science,3,2026
+STU03065,Science,7,2023
+STU03066,Management,6,2025
+STU03067,Science,2,2025
+STU03068,Science,5,2022
+STU03069,Computer Science,7,2024
+STU03070,Computer Science,1,2024
+STU03071,Commerce,1,2024
+STU03072,Commerce,4,2022
+STU03073,Information Technology,6,2024
+STU03074,Science,3,2022
+STU03075,Management,7,2026
+STU03076,Science,7,2024
+STU03077,Computer Science,5,2022
+STU03078,Science,4,2024
+STU03079,Information Technology,1,2026
+STU03080,Commerce,7,2025
+STU03081,Commerce,8,2023
+STU03082,Science,4,2026
+STU03083,Information Technology,5,2022
+STU03084,Information Technology,7,2023
+STU03085,Commerce,6,2022
+STU03086,Commerce,2,2026
+STU03087,Information Technology,6,2025
+STU03088,Information Technology,8,2024
+STU03089,Information Technology,7,2025
+STU03090,Commerce,4,2023
+STU03091,Commerce,5,2022
+STU03092,Commerce,3,2026
+STU03093,Science,6,2026
+STU03094,Information Technology,2,2022
+STU03095,Arts,3,2022
+STU03096,Science,3,2024
+STU03097,Information Technology,3,2022
+STU03098,Information Technology,3,2025
+STU03099,Information Technology,1,2026
+STU03100,Information Technology,6,2023
+STU03101,Commerce,4,2023
+STU03102,Computer Science,8,2026
+STU03103,Computer Science,2,2023
+STU03104,Commerce,6,2023
+STU03105,Science,2,2022
+STU03106,Information Technology,5,2026
+STU03107,Arts,4,2026
+STU03108,Commerce,4,2022
+STU03109,Arts,6,2026
+STU03110,Information Technology,7,2022
+STU03111,Management,3,2022
+STU03112,Science,7,2023
+STU03113,Computer Science,2,2024
+STU03114,Arts,3,2026
+STU03115,Commerce,3,2025
+STU03116,Commerce,8,2022
+STU03117,Management,1,2024
+STU03118,Management,4,2026
+STU03119,Computer Science,4,2025
+STU03120,Arts,7,2023
+STU03121,Management,4,2022
+STU03122,Arts,8,2024
+STU03123,Commerce,6,2024
+STU03124,Management,6,2023
+STU03125,Commerce,7,2022
+STU03126,Arts,2,2022
+STU03127,Science,4,2024
+STU03128,Arts,5,2026
+STU03129,Management,2,2024
+STU03130,Science,1,2024
+STU03131,Commerce,2,2026
+STU03132,Commerce,7,2025
+STU03133,Science,6,2025
+STU03134,Computer Science,3,2024
+STU03135,Science,6,2025
+STU03136,Computer Science,6,2024
+STU03137,Management,7,2025
+STU03138,Commerce,8,2025
+STU03139,Commerce,8,2025
+STU03140,Commerce,2,2026
+STU03141,Commerce,7,2023
+STU03142,Commerce,4,2025
+STU03143,Commerce,4,2022
+STU03144,Management,6,2024
+STU03145,Science,5,2026
+STU03146,Management,4,2025
+STU03147,Management,8,2023
+STU03148,Arts,2,2025
+STU03149,Arts,1,2023
+STU03150,Computer Science,1,2024
+STU03151,Science,7,2023
+STU03152,Information Technology,4,2025
+STU03153,Information Technology,4,2022
+STU03154,Science,6,2024
+STU03155,Computer Science,4,2026
+STU03156,Arts,5,2025
+STU03157,Science,1,2024
+STU03158,Arts,2,2026
+STU03159,Science,8,2022
+STU03160,Arts,4,2026
+STU03161,Computer Science,2,2023
+STU03162,Arts,3,2026
+STU03163,Computer Science,3,2026
+STU03164,Information Technology,3,2025
+STU03165,Computer Science,3,2025
+STU03166,Commerce,6,2025
+STU03167,Science,1,2023
+STU03168,Information Technology,3,2022
+STU03169,Science,4,2023
+STU03170,Management,5,2024
+STU03171,Management,8,2025
+STU03172,Arts,8,2023
+STU03173,Commerce,3,2024
+STU03174,Commerce,5,2022
+STU03175,Arts,1,2022
+STU03176,Management,5,2026
+STU03177,Management,2,2026
+STU03178,Information Technology,1,2026
+STU03179,Information Technology,6,2023
+STU03180,Information Technology,2,2024
+STU03181,Information Technology,4,2025
+STU03182,Information Technology,1,2023
+STU03183,Science,6,2025
+STU03184,Computer Science,7,2025
+STU03185,Management,5,2024
+STU03186,Arts,7,2024
+STU03187,Science,4,2023
+STU03188,Commerce,2,2026
+STU03189,Computer Science,2,2026
+STU03190,Arts,2,2026
+STU03191,Computer Science,2,2025
+STU03192,Science,3,2023
+STU03193,Science,2,2025
+STU03194,Information Technology,5,2023
+STU03195,Science,2,2026
+STU03196,Information Technology,5,2023
+STU03197,Information Technology,3,2024
+STU03198,Science,6,2022
+STU03199,Arts,5,2022
+STU03200,Information Technology,8,2023
+STU03201,Arts,4,2024
+STU03202,Arts,3,2022
+STU03203,Science,5,2026
+STU03204,Computer Science,6,2022
+STU03205,Information Technology,4,2026
+STU03206,Science,5,2023
+STU03207,Arts,4,2023
+STU03208,Science,3,2022
+STU03209,Commerce,3,2026
+STU03210,Information Technology,8,2025
+STU03211,Arts,6,2022
+STU03212,Information Technology,1,2022
+STU03213,Commerce,8,2025
+STU03214,Arts,6,2026
+STU03215,Management,1,2022
+STU03216,Information Technology,6,2023
+STU03217,Computer Science,5,2024
+STU03218,Commerce,8,2022
+STU03219,Arts,4,2023
+STU03220,Commerce,5,2022
+STU03221,Science,3,2024
+STU03222,Information Technology,3,2025
+STU03223,Science,5,2024
+STU03224,Science,7,2023
+STU03225,Management,8,2024
+STU03226,Science,7,2024
+STU03227,Management,5,2022
+STU03228,Commerce,5,2022
+STU03229,Science,3,2022
+STU03230,Arts,7,2026
+STU03231,Arts,3,2025
+STU03232,Information Technology,3,2022
+STU03233,Science,7,2023
+STU03234,Computer Science,5,2024
+STU03235,Management,3,2022
+STU03236,Management,7,2026
+STU03237,Commerce,8,2026
+STU03238,Arts,3,2023
+STU03239,Arts,5,2022
+STU03240,Computer Science,4,2023
+STU03241,Information Technology,6,2024
+STU03242,Information Technology,8,2026
+STU03243,Arts,5,2023
+STU03244,Management,7,2023
+STU03245,Science,5,2023
+STU03246,Science,8,2022
+STU03247,Science,4,2022
+STU03248,Computer Science,4,2024
+STU03249,Computer Science,4,2025
+STU03250,Commerce,8,2022
+STU03251,Commerce,5,2023
+STU03252,Science,2,2026
+STU03253,Computer Science,1,2026
+STU03254,Commerce,5,2025
+STU03255,Information Technology,7,2024
+STU03256,Information Technology,4,2024
+STU03257,Information Technology,5,2023
+STU03258,Information Technology,7,2023
+STU03259,Management,5,2023
+STU03260,Commerce,8,2025
+STU03261,Commerce,6,2025
+STU03262,Commerce,6,2025
+STU03263,Science,7,2025
+STU03264,Arts,6,2022
+STU03265,Management,1,2025
+STU03266,Management,4,2026
+STU03267,Science,2,2025
+STU03268,Science,5,2024
+STU03269,Computer Science,2,2023
+STU03270,Arts,5,2025
+STU03271,Computer Science,3,2024
+STU03272,Commerce,1,2023
+STU03273,Management,1,2024
+STU03274,Commerce,5,2022
+STU03275,Information Technology,1,2026
+STU03276,Arts,7,2025
+STU03277,Computer Science,7,2023
+STU03278,Information Technology,6,2025
+STU03279,Arts,2,2022
+STU03280,Science,7,2023
+STU03281,Computer Science,6,2025
+STU03282,Science,4,2022
+STU03283,Arts,1,2025
+STU03284,Computer Science,5,2026
+STU03285,Commerce,7,2024
+STU03286,Commerce,1,2023
+STU03287,Computer Science,1,2025
+STU03288,Information Technology,4,2023
+STU03289,Information Technology,5,2025
+STU03290,Information Technology,4,2025
+STU03291,Commerce,4,2022
+STU03292,Commerce,3,2022
+STU03293,Information Technology,1,2022
+STU03294,Information Technology,1,2022
+STU03295,Information Technology,1,2023
+STU03296,Science,6,2022
+STU03297,Information Technology,7,2026
+STU03298,Arts,4,2026
+STU03299,Management,1,2022
+STU03300,Science,4,2023
+STU03301,Management,8,2025
+STU03302,Information Technology,2,2025
+STU03303,Management,4,2024
+STU03304,Information Technology,5,2026
+STU03305,Computer Science,3,2025
+STU03306,Information Technology,4,2025
+STU03307,Information Technology,4,2024
+STU03308,Computer Science,4,2024
+STU03309,Computer Science,6,2023
+STU03310,Arts,5,2024
+STU03311,Management,1,2026
+STU03312,Commerce,1,2023
+STU03313,Arts,4,2022
+STU03314,Information Technology,8,2024
+STU03315,Commerce,1,2025
+STU03316,Arts,1,2026
+STU03317,Management,6,2024
+STU03318,Commerce,4,2025
+STU03319,Information Technology,2,2023
+STU03320,Computer Science,2,2024
+STU03321,Computer Science,6,2024
+STU03322,Computer Science,5,2023
+STU03323,Science,6,2025
+STU03324,Management,3,2026
+STU03325,Commerce,5,2023
+STU03326,Science,7,2022
+STU03327,Computer Science,3,2026
+STU03328,Information Technology,4,2026
+STU03329,Commerce,2,2026
+STU03330,Arts,6,2023
+STU03331,Management,1,2025
+STU03332,Arts,2,2025
+STU03333,Information Technology,6,2025
+STU03334,Arts,1,2026
+STU03335,Computer Science,8,2026
+STU03336,Information Technology,4,2024
+STU03337,Management,4,2022
+STU03338,Computer Science,5,2022
+STU03339,Arts,6,2026
+STU03340,Arts,4,2026
+STU03341,Management,8,2022
+STU03342,Information Technology,8,2023
+STU03343,Computer Science,2,2023
+STU03344,Management,6,2023
+STU03345,Management,3,2025
+STU03346,Science,8,2024
+STU03347,Management,3,2024
+STU03348,Computer Science,3,2024
+STU03349,Computer Science,6,2025
+STU03350,Science,7,2025
+STU03351,Computer Science,2,2022
+STU03352,Arts,5,2022
+STU03353,Computer Science,3,2023
+STU03354,Science,5,2024
+STU03355,Arts,5,2026
+STU03356,Commerce,8,2026
+STU03357,Computer Science,8,2025
+STU03358,Arts,6,2022
+STU03359,Information Technology,6,2022
+STU03360,Management,8,2024
+STU03361,Arts,2,2024
+STU03362,Science,6,2025
+STU03363,Computer Science,7,2022
+STU03364,Science,2,2026
+STU03365,Computer Science,8,2024
+STU03366,Science,6,2024
+STU03367,Management,3,2022
+STU03368,Information Technology,4,2026
+STU03369,Commerce,4,2024
+STU03370,Computer Science,8,2023
+STU03371,Arts,8,2023
+STU03372,Information Technology,7,2023
+STU03373,Information Technology,6,2022
+STU03374,Management,1,2026
+STU03375,Science,8,2026
+STU03376,Management,2,2026
+STU03377,Management,2,2023
+STU03378,Management,1,2024
+STU03379,Arts,8,2024
+STU03380,Commerce,4,2024
+STU03381,Science,2,2024
+STU03382,Science,1,2024
+STU03383,Arts,4,2025
+STU03384,Arts,6,2022
+STU03385,Science,8,2022
+STU03386,Information Technology,5,2026
+STU03387,Science,5,2026
+STU03388,Science,7,2026
+STU03389,Information Technology,8,2023
+STU03390,Science,3,2024
+STU03391,Information Technology,8,2022
+STU03392,Management,5,2023
+STU03393,Science,8,2025
+STU03394,Information Technology,1,2023
+STU03395,Commerce,1,2024
+STU03396,Science,8,2022
+STU03397,Commerce,6,2024
+STU03398,Arts,2,2025
+STU03399,Computer Science,8,2024
+STU03400,Science,1,2024
+STU03401,Science,6,2026
+STU03402,Arts,2,2023
+STU03403,Computer Science,1,2023
+STU03404,Arts,7,2025
+STU03405,Commerce,7,2024
+STU03406,Commerce,1,2026
+STU03407,Commerce,1,2022
+STU03408,Management,5,2022
+STU03409,Management,1,2023
+STU03410,Commerce,6,2024
+STU03411,Computer Science,8,2026
+STU03412,Arts,7,2024
+STU03413,Information Technology,2,2024
+STU03414,Computer Science,2,2022
+STU03415,Management,6,2024
+STU03416,Commerce,1,2024
+STU03417,Management,5,2024
+STU03418,Arts,4,2025
+STU03419,Computer Science,6,2024
+STU03420,Information Technology,2,2022
+STU03421,Management,7,2022
+STU03422,Science,6,2022
+STU03423,Management,2,2025
+STU03424,Commerce,3,2026
+STU03425,Management,1,2026
+STU03426,Arts,4,2023
+STU03427,Commerce,3,2022
+STU03428,Arts,1,2025
+STU03429,Science,5,2022
+STU03430,Information Technology,5,2025
+STU03431,Information Technology,1,2023
+STU03432,Science,2,2026
+STU03433,Information Technology,1,2025
+STU03434,Commerce,6,2025
+STU03435,Information Technology,3,2024
+STU03436,Management,1,2026
+STU03437,Information Technology,2,2024
+STU03438,Management,8,2025
+STU03439,Arts,3,2023
+STU03440,Science,6,2024
+STU03441,Arts,4,2026
+STU03442,Computer Science,2,2023
+STU03443,Commerce,3,2022
+STU03444,Information Technology,1,2023
+STU03445,Arts,6,2023
+STU03446,Science,3,2024
+STU03447,Information Technology,4,2022
+STU03448,Management,2,2022
+STU03449,Management,7,2023
+STU03450,Commerce,2,2024
+STU03451,Commerce,5,2022
+STU03452,Computer Science,7,2023
+STU03453,Commerce,6,2023
+STU03454,Commerce,5,2022
+STU03455,Science,8,2023
+STU03456,Arts,2,2023
+STU03457,Science,8,2022
+STU03458,Computer Science,5,2025
+STU03459,Arts,4,2022
+STU03460,Commerce,3,2024
+STU03461,Commerce,6,2025
+STU03462,Arts,8,2026
+STU03463,Arts,6,2024
+STU03464,Computer Science,1,2024
+STU03465,Commerce,4,2025
+STU03466,Science,6,2026
+STU03467,Management,4,2023
+STU03468,Information Technology,7,2025
+STU03469,Management,6,2024
+STU03470,Arts,1,2022
+STU03471,Information Technology,5,2025
+STU03472,Science,2,2026
+STU03473,Science,4,2022
+STU03474,Arts,4,2022
+STU03475,Information Technology,7,2026
+STU03476,Information Technology,7,2024
+STU03477,Management,4,2023
+STU03478,Management,5,2025
+STU03479,Commerce,6,2023
+STU03480,Science,6,2023
+STU03481,Science,6,2023
+STU03482,Information Technology,7,2024
+STU03483,Science,8,2022
+STU03484,Information Technology,7,2023
+STU03485,Commerce,2,2023
+STU03486,Computer Science,4,2022
+STU03487,Commerce,4,2025
+STU03488,Arts,5,2022
+STU03489,Commerce,5,2026
+STU03490,Science,6,2022
+STU03491,Computer Science,4,2023
+STU03492,Management,3,2022
+STU03493,Commerce,4,2023
+STU03494,Science,7,2025
+STU03495,Arts,3,2022
+STU03496,Management,1,2024
+STU03497,Computer Science,8,2025
+STU03498,Commerce,2,2024
+STU03499,Computer Science,5,2022
+STU03500,Commerce,7,2025
+STU03501,Computer Science,3,2022
+STU03502,Management,3,2022
+STU03503,Information Technology,3,2024
+STU03504,Information Technology,2,2023
+STU03505,Computer Science,2,2022
+STU03506,Arts,2,2025
+STU03507,Arts,4,2024
+STU03508,Science,5,2026
+STU03509,Computer Science,1,2024
+STU03510,Commerce,7,2024
+STU03511,Arts,6,2026
+STU03512,Management,1,2022
+STU03513,Computer Science,7,2023
+STU03514,Computer Science,1,2025
+STU03515,Information Technology,5,2023
+STU03516,Arts,4,2026
+STU03517,Information Technology,5,2023
+STU03518,Arts,8,2024
+STU03519,Science,8,2026
+STU03520,Arts,3,2023
+STU03521,Science,5,2026
+STU03522,Information Technology,8,2022
+STU03523,Science,6,2023
+STU03524,Information Technology,8,2024
+STU03525,Information Technology,4,2024
+STU03526,Information Technology,3,2026
+STU03527,Computer Science,5,2026
+STU03528,Computer Science,7,2025
+STU03529,Information Technology,8,2025
+STU03530,Computer Science,6,2023
+STU03531,Commerce,6,2026
+STU03532,Computer Science,5,2025
+STU03533,Computer Science,3,2022
+STU03534,Arts,4,2026
+STU03535,Computer Science,4,2023
+STU03536,Computer Science,7,2024
+STU03537,Computer Science,5,2024
+STU03538,Computer Science,7,2026
+STU03539,Management,1,2023
+STU03540,Science,7,2023
+STU03541,Science,5,2022
+STU03542,Management,8,2023
+STU03543,Computer Science,4,2022
+STU03544,Science,4,2024
+STU03545,Computer Science,2,2026
+STU03546,Management,7,2024
+STU03547,Commerce,6,2026
+STU03548,Arts,7,2026
+STU03549,Information Technology,1,2022
+STU03550,Management,2,2024
+STU03551,Commerce,8,2024
+STU03552,Management,1,2023
+STU03553,Arts,5,2026
+STU03554,Science,4,2023
+STU03555,Commerce,8,2022
+STU03556,Commerce,7,2024
+STU03557,Science,8,2023
+STU03558,Commerce,3,2023
+STU03559,Information Technology,5,2024
+STU03560,Commerce,6,2025
+STU03561,Computer Science,8,2023
+STU03562,Information Technology,1,2023
+STU03563,Commerce,8,2022
+STU03564,Science,3,2023
+STU03565,Science,2,2024
+STU03566,Information Technology,5,2025
+STU03567,Commerce,7,2023
+STU03568,Computer Science,2,2022
+STU03569,Science,1,2024
+STU03570,Information Technology,8,2025
+STU03571,Science,8,2022
+STU03572,Arts,2,2024
+STU03573,Science,8,2022
+STU03574,Information Technology,8,2024
+STU03575,Arts,8,2025
+STU03576,Science,2,2025
+STU03577,Management,5,2025
+STU03578,Arts,8,2025
+STU03579,Arts,8,2023
+STU03580,Computer Science,5,2026
+STU03581,Arts,2,2023
+STU03582,Science,1,2023
+STU03583,Information Technology,3,2025
+STU03584,Information Technology,1,2023
+STU03585,Science,2,2022
+STU03586,Information Technology,1,2025
+STU03587,Commerce,7,2025
+STU03588,Science,5,2024
+STU03589,Management,5,2022
+STU03590,Arts,7,2025
+STU03591,Computer Science,4,2022
+STU03592,Information Technology,4,2024
+STU03593,Arts,2,2024
+STU03594,Management,4,2025
+STU03595,Information Technology,2,2026
+STU03596,Information Technology,5,2022
+STU03597,Commerce,8,2022
+STU03598,Management,5,2024
+STU03599,Information Technology,3,2026
+STU03600,Management,6,2022
+STU03601,Commerce,7,2024
+STU03602,Management,4,2024
+STU03603,Computer Science,3,2023
+STU03604,Management,6,2025
+STU03605,Arts,2,2023
+STU03606,Computer Science,8,2024
+STU03607,Information Technology,3,2026
+STU03608,Science,3,2023
+STU03609,Management,6,2022
+STU03610,Science,1,2026
+STU03611,Management,2,2023
+STU03612,Science,2,2025
+STU03613,Management,4,2025
+STU03614,Computer Science,5,2024
+STU03615,Science,2,2022
+STU03616,Commerce,3,2026
+STU03617,Computer Science,7,2025
+STU03618,Commerce,8,2024
+STU03619,Commerce,1,2026
+STU03620,Computer Science,6,2025
+STU03621,Arts,1,2025
+STU03622,Information Technology,5,2022
+STU03623,Information Technology,8,2025
+STU03624,Commerce,7,2023
+STU03625,Science,2,2022
+STU03626,Science,3,2023
+STU03627,Science,7,2022
+STU03628,Information Technology,7,2022
+STU03629,Arts,3,2025
+STU03630,Science,1,2024
+STU03631,Commerce,4,2023
+STU03632,Management,5,2022
+STU03633,Computer Science,4,2025
+STU03634,Science,8,2025
+STU03635,Arts,7,2024
+STU03636,Commerce,7,2022
+STU03637,Management,1,2022
+STU03638,Commerce,7,2022
+STU03639,Computer Science,7,2022
+STU03640,Management,4,2026
+STU03641,Science,5,2023
+STU03642,Arts,7,2025
+STU03643,Arts,8,2026
+STU03644,Commerce,5,2026
+STU03645,Arts,1,2023
+STU03646,Management,5,2024
+STU03647,Management,6,2024
+STU03648,Management,1,2022
+STU03649,Arts,7,2025
+STU03650,Science,2,2024
+STU03651,Computer Science,8,2023
+STU03652,Computer Science,5,2024
+STU03653,Commerce,3,2025
+STU03654,Management,1,2022
+STU03655,Science,1,2025
+STU03656,Commerce,6,2026
+STU03657,Management,4,2025
+STU03658,Arts,7,2025
+STU03659,Commerce,2,2022
+STU03660,Commerce,8,2025
+STU03661,Management,8,2025
+STU03662,Commerce,1,2024
+STU03663,Arts,6,2024
+STU03664,Arts,8,2025
+STU03665,Management,3,2022
+STU03666,Commerce,1,2023
+STU03667,Management,8,2025
+STU03668,Information Technology,4,2026
+STU03669,Commerce,1,2023
+STU03670,Information Technology,7,2024
+STU03671,Computer Science,6,2026
+STU03672,Computer Science,1,2022
+STU03673,Management,3,2023
+STU03674,Computer Science,1,2022
+STU03675,Management,8,2023
+STU03676,Commerce,1,2025
+STU03677,Commerce,7,2023
+STU03678,Science,5,2026
+STU03679,Management,5,2026
+STU03680,Science,7,2026
+STU03681,Science,8,2025
+STU03682,Computer Science,2,2025
+STU03683,Information Technology,1,2024
+STU03684,Management,1,2026
+STU03685,Arts,6,2022
+STU03686,Computer Science,5,2025
+STU03687,Computer Science,1,2022
+STU03688,Arts,2,2023
+STU03689,Arts,5,2023
+STU03690,Information Technology,6,2025
+STU03691,Commerce,3,2025
+STU03692,Management,8,2022
+STU03693,Information Technology,8,2025
+STU03694,Information Technology,7,2023
+STU03695,Commerce,4,2022
+STU03696,Management,8,2024
+STU03697,Information Technology,6,2024
+STU03698,Commerce,5,2023
+STU03699,Information Technology,4,2023
+STU03700,Science,7,2026
+STU03701,Computer Science,5,2023
+STU03702,Information Technology,2,2026
+STU03703,Information Technology,8,2026
+STU03704,Arts,1,2023
+STU03705,Arts,6,2024
+STU03706,Management,6,2025
+STU03707,Computer Science,5,2024
+STU03708,Science,1,2024
+STU03709,Commerce,4,2023
+STU03710,Arts,8,2022
+STU03711,Commerce,2,2022
+STU03712,Arts,6,2023
+STU03713,Science,7,2025
+STU03714,Information Technology,8,2023
+STU03715,Science,5,2022
+STU03716,Information Technology,3,2023
+STU03717,Commerce,6,2024
+STU03718,Information Technology,4,2023
+STU03719,Science,6,2023
+STU03720,Information Technology,6,2022
+STU03721,Management,6,2023
+STU03722,Management,2,2023
+STU03723,Science,7,2026
+STU03724,Arts,5,2026
+STU03725,Computer Science,8,2023
+STU03726,Arts,6,2022
+STU03727,Computer Science,8,2022
+STU03728,Management,8,2023
+STU03729,Commerce,8,2024
+STU03730,Management,6,2024
+STU03731,Science,5,2023
+STU03732,Arts,1,2023
+STU03733,Commerce,4,2023
+STU03734,Arts,4,2024
+STU03735,Information Technology,7,2025
+STU03736,Information Technology,5,2022
+STU03737,Commerce,4,2024
+STU03738,Management,2,2025
+STU03739,Science,6,2025
+STU03740,Science,4,2024
+STU03741,Information Technology,1,2024
+STU03742,Information Technology,3,2025
+STU03743,Arts,8,2023
+STU03744,Commerce,1,2024
+STU03745,Information Technology,4,2023
+STU03746,Arts,5,2024
+STU03747,Commerce,1,2022
+STU03748,Arts,2,2023
+STU03749,Arts,8,2022
+STU03750,Arts,5,2023
+STU03751,Management,2,2024
+STU03752,Science,2,2024
+STU03753,Arts,4,2026
+STU03754,Information Technology,6,2022
+STU03755,Computer Science,6,2026
+STU03756,Information Technology,2,2023
+STU03757,Management,6,2025
+STU03758,Management,8,2025
+STU03759,Computer Science,2,2026
+STU03760,Management,1,2022
+STU03761,Information Technology,8,2026
+STU03762,Management,5,2022
+STU03763,Management,7,2026
+STU03764,Management,3,2025
+STU03765,Commerce,3,2024
+STU03766,Commerce,2,2023
+STU03767,Science,2,2022
+STU03768,Science,4,2026
+STU03769,Science,1,2025
+STU03770,Commerce,7,2026
+STU03771,Commerce,5,2025
+STU03772,Information Technology,8,2026
+STU03773,Management,5,2026
+STU03774,Computer Science,3,2024
+STU03775,Commerce,5,2025
+STU03776,Information Technology,2,2023
+STU03777,Management,7,2025
+STU03778,Arts,6,2025
+STU03779,Arts,2,2024
+STU03780,Commerce,5,2025
+STU03781,Computer Science,5,2023
+STU03782,Information Technology,2,2025
+STU03783,Computer Science,1,2024
+STU03784,Science,7,2023
+STU03785,Arts,3,2026
+STU03786,Management,5,2022
+STU03787,Information Technology,2,2025
+STU03788,Computer Science,6,2023
+STU03789,Arts,1,2023
+STU03790,Information Technology,3,2022
+STU03791,Computer Science,5,2022
+STU03792,Information Technology,4,2022
+STU03793,Information Technology,5,2026
+STU03794,Management,2,2026
+STU03795,Arts,4,2024
+STU03796,Information Technology,7,2022
+STU03797,Science,3,2026
+STU03798,Computer Science,2,2025
+STU03799,Computer Science,7,2024
+STU03800,Computer Science,7,2026
+STU03801,Arts,6,2024
+STU03802,Management,7,2023
+STU03803,Science,7,2025
+STU03804,Computer Science,6,2024
+STU03805,Computer Science,5,2025
+STU03806,Arts,1,2025
+STU03807,Computer Science,5,2026
+STU03808,Computer Science,3,2023
+STU03809,Management,7,2022
+STU03810,Management,4,2024
+STU03811,Information Technology,8,2025
+STU03812,Commerce,5,2026
+STU03813,Science,5,2023
+STU03814,Commerce,8,2025
+STU03815,Commerce,4,2026
+STU03816,Computer Science,4,2026
+STU03817,Commerce,3,2026
+STU03818,Science,8,2026
+STU03819,Management,7,2025
+STU03820,Arts,2,2023
+STU03821,Computer Science,4,2024
+STU03822,Computer Science,3,2025
+STU03823,Management,6,2023
+STU03824,Information Technology,1,2025
+STU03825,Management,6,2024
+STU03826,Arts,6,2025
+STU03827,Commerce,2,2024
+STU03828,Management,2,2025
+STU03829,Science,6,2022
+STU03830,Computer Science,3,2025
+STU03831,Arts,8,2026
+STU03832,Information Technology,7,2026
+STU03833,Science,8,2026
+STU03834,Management,5,2023
+STU03835,Computer Science,8,2022
+STU03836,Science,1,2025
+STU03837,Information Technology,3,2022
+STU03838,Management,1,2023
+STU03839,Arts,6,2025
+STU03840,Arts,5,2024
+STU03841,Arts,3,2025
+STU03842,Commerce,3,2025
+STU03843,Management,6,2022
+STU03844,Information Technology,2,2025
+STU03845,Arts,5,2024
+STU03846,Commerce,5,2024
+STU03847,Science,2,2024
+STU03848,Commerce,2,2024
+STU03849,Science,3,2024
+STU03850,Information Technology,5,2023
+STU03851,Science,3,2023
+STU03852,Computer Science,4,2022
+STU03853,Computer Science,5,2023
+STU03854,Commerce,2,2023
+STU03855,Commerce,5,2024
+STU03856,Science,2,2026
+STU03857,Commerce,2,2022
+STU03858,Computer Science,2,2023
+STU03859,Information Technology,3,2022
+STU03860,Commerce,1,2026
+STU03861,Management,8,2025
+STU03862,Management,3,2023
+STU03863,Information Technology,7,2024
+STU03864,Management,8,2025
+STU03865,Management,7,2026
+STU03866,Science,7,2024
+STU03867,Management,1,2023
+STU03868,Science,3,2025
+STU03869,Information Technology,6,2025
+STU03870,Science,5,2025
+STU03871,Computer Science,1,2022
+STU03872,Computer Science,5,2025
+STU03873,Arts,7,2022
+STU03874,Commerce,7,2026
+STU03875,Management,4,2026
+STU03876,Management,2,2024
+STU03877,Science,3,2025
+STU03878,Information Technology,3,2022
+STU03879,Information Technology,3,2026
+STU03880,Computer Science,3,2023
+STU03881,Arts,4,2023
+STU03882,Information Technology,1,2025
+STU03883,Management,3,2026
+STU03884,Commerce,3,2024
+STU03885,Computer Science,2,2024
+STU03886,Commerce,8,2024
+STU03887,Computer Science,6,2023
+STU03888,Information Technology,8,2024
+STU03889,Computer Science,5,2026
+STU03890,Science,1,2023
+STU03891,Management,8,2025
+STU03892,Arts,4,2025
+STU03893,Commerce,6,2026
+STU03894,Information Technology,4,2025
+STU03895,Management,4,2026
+STU03896,Arts,4,2025
+STU03897,Management,3,2026
+STU03898,Computer Science,5,2025
+STU03899,Information Technology,6,2026
+STU03900,Arts,1,2026
+STU03901,Management,2,2026
+STU03902,Arts,7,2024
+STU03903,Management,5,2025
+STU03904,Computer Science,8,2026
+STU03905,Arts,5,2023
+STU03906,Science,6,2022
+STU03907,Science,8,2026
+STU03908,Arts,6,2025
+STU03909,Information Technology,3,2024
+STU03910,Arts,5,2025
+STU03911,Information Technology,2,2022
+STU03912,Arts,3,2024
+STU03913,Information Technology,6,2023
+STU03914,Management,2,2023
+STU03915,Science,6,2026
+STU03916,Computer Science,5,2024
+STU03917,Computer Science,3,2022
+STU03918,Arts,1,2023
+STU03919,Computer Science,6,2023
+STU03920,Management,7,2026
+STU03921,Arts,6,2023
+STU03922,Management,4,2023
+STU03923,Commerce,6,2023
+STU03924,Commerce,4,2022
+STU03925,Management,3,2025
+STU03926,Management,3,2024
+STU03927,Management,2,2024
+STU03928,Computer Science,8,2023
+STU03929,Management,6,2025
+STU03930,Science,2,2022
+STU03931,Science,7,2026
+STU03932,Computer Science,2,2024
+STU03933,Science,5,2023
+STU03934,Science,2,2024
+STU03935,Information Technology,3,2026
+STU03936,Arts,6,2022
+STU03937,Management,8,2024
+STU03938,Commerce,8,2024
+STU03939,Science,8,2026
+STU03940,Management,2,2024
+STU03941,Management,1,2025
+STU03942,Information Technology,8,2025
+STU03943,Arts,8,2026
+STU03944,Arts,3,2023
+STU03945,Computer Science,1,2025
+STU03946,Science,6,2023
+STU03947,Computer Science,1,2026
+STU03948,Commerce,1,2026
+STU03949,Arts,8,2023
+STU03950,Information Technology,4,2024
+STU03951,Commerce,1,2026
+STU03952,Information Technology,6,2022
+STU03953,Science,3,2025
+STU03954,Commerce,5,2026
+STU03955,Management,8,2026
+STU03956,Arts,2,2022
+STU03957,Management,6,2025
+STU03958,Science,7,2025
+STU03959,Computer Science,4,2022
+STU03960,Information Technology,8,2025
+STU03961,Arts,4,2025
+STU03962,Arts,4,2026
+STU03963,Management,8,2022
+STU03964,Commerce,6,2026
+STU03965,Information Technology,7,2024
+STU03966,Arts,7,2023
+STU03967,Science,6,2023
+STU03968,Information Technology,2,2025
+STU03969,Management,4,2026
+STU03970,Management,7,2023
+STU03971,Commerce,5,2026
+STU03972,Arts,3,2025
+STU03973,Computer Science,3,2022
+STU03974,Information Technology,7,2024
+STU03975,Computer Science,2,2026
+STU03976,Science,1,2022
+STU03977,Management,7,2022
+STU03978,Arts,3,2022
+STU03979,Management,7,2024
+STU03980,Computer Science,5,2022
+STU03981,Commerce,8,2026
+STU03982,Computer Science,5,2022
+STU03983,Science,7,2022
+STU03984,Science,7,2023
+STU03985,Arts,2,2025
+STU03986,Commerce,8,2026
+STU03987,Information Technology,6,2023
+STU03988,Computer Science,1,2024
+STU03989,Commerce,1,2025
+STU03990,Commerce,3,2025
+STU03991,Science,1,2022
+STU03992,Science,3,2026
+STU03993,Computer Science,8,2026
+STU03994,Information Technology,4,2025
+STU03995,Management,1,2024
+STU03996,Commerce,4,2023
+STU03997,Computer Science,2,2026
+STU03998,Arts,7,2026
+STU03999,Science,1,2024
+STU04000,Management,7,2025
+STU04001,Information Technology,4,2023
+STU04002,Arts,1,2025
+STU04003,Computer Science,6,2022
+STU04004,Commerce,4,2026
+STU04005,Science,7,2024
+STU04006,Arts,5,2024
+STU04007,Information Technology,7,2022
+STU04008,Management,4,2024
+STU04009,Information Technology,1,2022
+STU04010,Computer Science,2,2026
+STU04011,Commerce,4,2025
+STU04012,Arts,4,2024
+STU04013,Science,7,2026
+STU04014,Commerce,4,2026
+STU04015,Information Technology,7,2022
+STU04016,Computer Science,2,2022
+STU04017,Information Technology,4,2023
+STU04018,Computer Science,7,2022
+STU04019,Information Technology,1,2024
+STU04020,Science,3,2024
+STU04021,Computer Science,7,2024
+STU04022,Computer Science,5,2022
+STU04023,Management,7,2026
+STU04024,Information Technology,5,2026
+STU04025,Commerce,7,2024
+STU04026,Computer Science,8,2022
+STU04027,Information Technology,8,2023
+STU04028,Commerce,1,2025
+STU04029,Science,5,2025
+STU04030,Commerce,1,2023
+STU04031,Management,2,2026
+STU04032,Management,3,2026
+STU04033,Information Technology,6,2024
+STU04034,Information Technology,4,2023
+STU04035,Commerce,7,2024
+STU04036,Computer Science,3,2022
+STU04037,Science,5,2024
+STU04038,Management,7,2022
+STU04039,Information Technology,8,2022
+STU04040,Commerce,2,2024
+STU04041,Information Technology,6,2024
+STU04042,Management,1,2026
+STU04043,Science,5,2024
+STU04044,Computer Science,4,2026
+STU04045,Commerce,8,2026
+STU04046,Computer Science,7,2023
+STU04047,Commerce,8,2026
+STU04048,Information Technology,7,2024
+STU04049,Commerce,4,2024
+STU04050,Commerce,6,2022
+STU04051,Information Technology,1,2023
+STU04052,Commerce,5,2024
+STU04053,Science,1,2023
+STU04054,Science,6,2024
+STU04055,Computer Science,8,2022
+STU04056,Commerce,6,2023
+STU04057,Arts,7,2025
+STU04058,Management,2,2025
+STU04059,Information Technology,8,2026
+STU04060,Management,5,2026
+STU04061,Computer Science,6,2026
+STU04062,Computer Science,7,2022
+STU04063,Management,6,2025
+STU04064,Management,3,2023
+STU04065,Science,5,2023
+STU04066,Commerce,6,2023
+STU04067,Arts,7,2024
+STU04068,Commerce,4,2022
+STU04069,Science,5,2024
+STU04070,Computer Science,5,2022
+STU04071,Computer Science,1,2024
+STU04072,Science,1,2025
+STU04073,Arts,1,2022
+STU04074,Arts,6,2022
+STU04075,Information Technology,4,2026
+STU04076,Computer Science,7,2025
+STU04077,Arts,6,2023
+STU04078,Management,2,2026
+STU04079,Information Technology,1,2023
+STU04080,Science,3,2026
+STU04081,Arts,8,2022
+STU04082,Information Technology,1,2025
+STU04083,Science,2,2022
+STU04084,Science,1,2022
+STU04085,Management,4,2024
+STU04086,Management,8,2022
+STU04087,Information Technology,6,2024
+STU04088,Arts,4,2023
+STU04089,Arts,2,2022
+STU04090,Arts,3,2026
+STU04091,Science,5,2026
+STU04092,Computer Science,3,2026
+STU04093,Commerce,6,2022
+STU04094,Commerce,8,2023
+STU04095,Arts,2,2023
+STU04096,Management,3,2023
+STU04097,Management,2,2024
+STU04098,Computer Science,6,2024
+STU04099,Science,4,2024
+STU04100,Commerce,3,2023
+STU04101,Computer Science,2,2026
+STU04102,Arts,1,2026
+STU04103,Information Technology,4,2023
+STU04104,Computer Science,6,2023
+STU04105,Computer Science,2,2024
+STU04106,Commerce,1,2023
+STU04107,Computer Science,4,2026
+STU04108,Arts,6,2024
+STU04109,Management,3,2022
+STU04110,Information Technology,3,2022
+STU04111,Computer Science,2,2022
+STU04112,Commerce,6,2023
+STU04113,Computer Science,7,2023
+STU04114,Arts,7,2026
+STU04115,Information Technology,5,2026
+STU04116,Commerce,6,2022
+STU04117,Computer Science,4,2026
+STU04118,Computer Science,1,2024
+STU04119,Information Technology,3,2023
+STU04120,Computer Science,6,2024
+STU04121,Science,6,2024
+STU04122,Arts,8,2022
+STU04123,Arts,8,2026
+STU04124,Information Technology,2,2022
+STU04125,Science,1,2022
+STU04126,Management,3,2023
+STU04127,Computer Science,8,2022
+STU04128,Computer Science,7,2022
+STU04129,Management,1,2023
+STU04130,Commerce,2,2023
+STU04131,Computer Science,5,2022
+STU04132,Arts,6,2026
+STU04133,Science,8,2026
+STU04134,Management,7,2025
+STU04135,Arts,2,2024
+STU04136,Arts,1,2026
+STU04137,Arts,6,2023
+STU04138,Information Technology,5,2024
+STU04139,Arts,8,2022
+STU04140,Management,5,2025
+STU04141,Science,5,2022
+STU04142,Arts,3,2025
+STU04143,Computer Science,1,2025
+STU04144,Commerce,8,2023
+STU04145,Computer Science,7,2025
+STU04146,Information Technology,2,2023
+STU04147,Commerce,6,2023
+STU04148,Arts,3,2024
+STU04149,Arts,4,2023
+STU04150,Commerce,7,2025
+STU04151,Information Technology,7,2023
+STU04152,Management,2,2024
+STU04153,Arts,3,2026
+STU04154,Arts,7,2023
+STU04155,Information Technology,8,2024
+STU04156,Information Technology,1,2026
+STU04157,Science,7,2023
+STU04158,Information Technology,4,2022
+STU04159,Information Technology,5,2023
+STU04160,Computer Science,1,2026
+STU04161,Commerce,6,2025
+STU04162,Commerce,6,2026
+STU04163,Management,6,2023
+STU04164,Information Technology,7,2026
+STU04165,Science,8,2023
+STU04166,Science,7,2025
+STU04167,Commerce,6,2026
+STU04168,Information Technology,8,2023
+STU04169,Management,6,2026
+STU04170,Science,6,2025
+STU04171,Commerce,5,2025
+STU04172,Information Technology,7,2025
+STU04173,Management,1,2022
+STU04174,Commerce,5,2025
+STU04175,Commerce,4,2023
+STU04176,Commerce,8,2023
+STU04177,Information Technology,1,2022
+STU04178,Science,6,2022
+STU04179,Commerce,2,2026
+STU04180,Commerce,8,2023
+STU04181,Management,7,2023
+STU04182,Commerce,2,2024
+STU04183,Computer Science,7,2025
+STU04184,Arts,4,2024
+STU04185,Computer Science,8,2024
+STU04186,Management,6,2026
+STU04187,Information Technology,1,2024
+STU04188,Information Technology,2,2025
+STU04189,Computer Science,4,2026
+STU04190,Arts,2,2025
+STU04191,Commerce,2,2022
+STU04192,Commerce,8,2023
+STU04193,Science,7,2025
+STU04194,Computer Science,4,2024
+STU04195,Management,2,2023
+STU04196,Commerce,2,2023
+STU04197,Management,8,2022
+STU04198,Computer Science,3,2023
+STU04199,Arts,1,2025
+STU04200,Information Technology,4,2022
+STU04201,Science,4,2026
+STU04202,Science,5,2023
+STU04203,Commerce,3,2026
+STU04204,Computer Science,8,2023
+STU04205,Information Technology,6,2026
+STU04206,Science,8,2024
+STU04207,Arts,3,2026
+STU04208,Arts,6,2022
+STU04209,Information Technology,3,2025
+STU04210,Management,6,2023
+STU04211,Computer Science,6,2023
+STU04212,Science,3,2022
+STU04213,Commerce,8,2026
+STU04214,Science,7,2025
+STU04215,Science,8,2026
+STU04216,Arts,2,2024
+STU04217,Commerce,6,2022
+STU04218,Commerce,1,2023
+STU04219,Management,1,2024
+STU04220,Computer Science,8,2022
+STU04221,Computer Science,2,2026
+STU04222,Management,7,2026
+STU04223,Science,4,2024
+STU04224,Management,3,2024
+STU04225,Science,1,2025
+STU04226,Information Technology,6,2025
+STU04227,Commerce,6,2022
+STU04228,Management,4,2024
+STU04229,Commerce,7,2025
+STU04230,Computer Science,3,2026
+STU04231,Computer Science,5,2024
+STU04232,Arts,3,2026
+STU04233,Management,5,2024
+STU04234,Information Technology,2,2023
+STU04235,Information Technology,4,2024
+STU04236,Computer Science,5,2025
+STU04237,Arts,5,2026
+STU04238,Computer Science,4,2023
+STU04239,Science,6,2023
+STU04240,Information Technology,5,2025
+STU04241,Commerce,3,2025
+STU04242,Information Technology,2,2023
+STU04243,Science,6,2025
+STU04244,Computer Science,8,2022
+STU04245,Commerce,7,2023
+STU04246,Information Technology,6,2026
+STU04247,Information Technology,8,2024
+STU04248,Information Technology,8,2026
+STU04249,Arts,5,2023
+STU04250,Commerce,1,2023
+STU04251,Commerce,6,2026
+STU04252,Commerce,5,2026
+STU04253,Arts,3,2026
+STU04254,Commerce,7,2023
+STU04255,Commerce,7,2026
+STU04256,Information Technology,3,2024
+STU04257,Information Technology,4,2026
+STU04258,Computer Science,2,2026
+STU04259,Management,2,2024
+STU04260,Computer Science,3,2023
+STU04261,Information Technology,3,2026
+STU04262,Information Technology,3,2024
+STU04263,Information Technology,2,2024
+STU04264,Science,4,2025
+STU04265,Management,5,2026
+STU04266,Arts,3,2022
+STU04267,Commerce,5,2026
+STU04268,Arts,3,2024
+STU04269,Computer Science,6,2022
+STU04270,Management,6,2023
+STU04271,Science,8,2024
+STU04272,Management,1,2025
+STU04273,Arts,7,2024
+STU04274,Information Technology,3,2022
+STU04275,Computer Science,1,2024
+STU04276,Science,6,2023
+STU04277,Computer Science,2,2023
+STU04278,Science,2,2025
+STU04279,Science,8,2026
+STU04280,Arts,2,2022
+STU04281,Commerce,5,2025
+STU04282,Arts,2,2024
+STU04283,Information Technology,1,2023
+STU04284,Commerce,1,2025
+STU04285,Computer Science,1,2023
+STU04286,Science,4,2025
+STU04287,Science,4,2024
+STU04288,Science,1,2022
+STU04289,Science,3,2025
+STU04290,Information Technology,3,2026
+STU04291,Computer Science,5,2024
+STU04292,Arts,8,2025
+STU04293,Commerce,6,2022
+STU04294,Computer Science,8,2023
+STU04295,Arts,2,2023
+STU04296,Arts,2,2025
+STU04297,Commerce,7,2023
+STU04298,Science,3,2025
+STU04299,Computer Science,7,2023
+STU04300,Computer Science,4,2025
+STU04301,Information Technology,2,2023
+STU04302,Management,7,2024
+STU04303,Computer Science,5,2022
+STU04304,Computer Science,7,2025
+STU04305,Science,4,2022
+STU04306,Science,2,2026
+STU04307,Science,6,2026
+STU04308,Science,1,2024
+STU04309,Science,6,2026
+STU04310,Management,4,2026
+STU04311,Management,7,2022
+STU04312,Arts,7,2025
+STU04313,Commerce,4,2023
+STU04314,Computer Science,8,2026
+STU04315,Science,1,2026
+STU04316,Information Technology,1,2026
+STU04317,Arts,8,2024
+STU04318,Commerce,5,2022
+STU04319,Arts,4,2022
+STU04320,Computer Science,2,2022
+STU04321,Management,3,2026
+STU04322,Commerce,6,2024
+STU04323,Commerce,7,2023
+STU04324,Information Technology,8,2024
+STU04325,Arts,4,2022
+STU04326,Commerce,4,2024
+STU04327,Arts,2,2024
+STU04328,Commerce,1,2025
+STU04329,Computer Science,4,2022
+STU04330,Arts,5,2026
+STU04331,Information Technology,1,2022
+STU04332,Information Technology,4,2024
+STU04333,Arts,6,2023
+STU04334,Arts,7,2025
+STU04335,Arts,8,2025
+STU04336,Commerce,3,2022
+STU04337,Science,4,2024
+STU04338,Information Technology,7,2024
+STU04339,Science,6,2024
+STU04340,Management,3,2022
+STU04341,Computer Science,6,2022
+STU04342,Commerce,2,2024
+STU04343,Commerce,4,2023
+STU04344,Information Technology,3,2024
+STU04345,Commerce,8,2022
+STU04346,Management,1,2025
+STU04347,Computer Science,7,2022
+STU04348,Computer Science,3,2025
+STU04349,Science,1,2026
+STU04350,Commerce,6,2023
+STU04351,Management,6,2022
+STU04352,Management,2,2022
+STU04353,Management,1,2023
+STU04354,Commerce,1,2022
+STU04355,Commerce,4,2026
+STU04356,Science,2,2026
+STU04357,Arts,6,2026
+STU04358,Information Technology,1,2026
+STU04359,Science,7,2024
+STU04360,Arts,7,2023
+STU04361,Computer Science,6,2024
+STU04362,Science,8,2023
+STU04363,Commerce,8,2026
+STU04364,Arts,1,2024
+STU04365,Management,3,2023
+STU04366,Arts,7,2025
+STU04367,Computer Science,3,2023
+STU04368,Computer Science,6,2023
+STU04369,Arts,7,2023
+STU04370,Management,8,2022
+STU04371,Management,3,2022
+STU04372,Information Technology,3,2024
+STU04373,Information Technology,1,2026
+STU04374,Science,3,2023
+STU04375,Information Technology,3,2025
+STU04376,Management,4,2023
+STU04377,Information Technology,4,2023
+STU04378,Information Technology,7,2022
+STU04379,Computer Science,7,2024
+STU04380,Arts,6,2025
+STU04381,Arts,1,2023
+STU04382,Computer Science,4,2024
+STU04383,Commerce,6,2024
+STU04384,Management,2,2023
+STU04385,Commerce,4,2025
+STU04386,Science,6,2024
+STU04387,Information Technology,7,2022
+STU04388,Computer Science,7,2024
+STU04389,Commerce,4,2023
+STU04390,Management,4,2025
+STU04391,Information Technology,4,2023
+STU04392,Science,6,2026
+STU04393,Computer Science,4,2025
+STU04394,Computer Science,4,2022
+STU04395,Management,2,2024
+STU04396,Management,4,2026
+STU04397,Information Technology,2,2023
+STU04398,Information Technology,5,2025
+STU04399,Computer Science,8,2025
+STU04400,Management,7,2025
+STU04401,Commerce,4,2022
+STU04402,Computer Science,8,2023
+STU04403,Commerce,8,2023
+STU04404,Arts,4,2023
+STU04405,Information Technology,7,2026
+STU04406,Arts,3,2022
+STU04407,Information Technology,8,2024
+STU04408,Information Technology,3,2026
+STU04409,Information Technology,3,2026
+STU04410,Information Technology,2,2025
+STU04411,Computer Science,7,2026
+STU04412,Management,3,2024
+STU04413,Commerce,7,2025
+STU04414,Science,1,2024
+STU04415,Commerce,5,2022
+STU04416,Commerce,4,2022
+STU04417,Commerce,4,2026
+STU04418,Computer Science,2,2022
+STU04419,Science,1,2023
+STU04420,Computer Science,3,2025
+STU04421,Science,4,2024
+STU04422,Arts,7,2024
+STU04423,Science,4,2026
+STU04424,Commerce,2,2025
+STU04425,Information Technology,3,2026
+STU04426,Arts,5,2025
+STU04427,Information Technology,4,2026
+STU04428,Commerce,8,2025
+STU04429,Science,4,2024
+STU04430,Arts,5,2026
+STU04431,Arts,1,2026
+STU04432,Computer Science,2,2022
+STU04433,Arts,7,2026
+STU04434,Computer Science,3,2025
+STU04435,Management,4,2026
+STU04436,Arts,5,2025
+STU04437,Management,1,2026
+STU04438,Arts,5,2023
+STU04439,Commerce,3,2022
+STU04440,Information Technology,2,2022
+STU04441,Information Technology,4,2023
+STU04442,Commerce,4,2023
+STU04443,Science,2,2024
+STU04444,Commerce,5,2022
+STU04445,Science,6,2022
+STU04446,Commerce,3,2024
+STU04447,Information Technology,8,2025
+STU04448,Information Technology,5,2022
+STU04449,Management,7,2024
+STU04450,Arts,1,2025
+STU04451,Arts,7,2025
+STU04452,Information Technology,3,2022
+STU04453,Commerce,6,2025
+STU04454,Science,7,2022
+STU04455,Management,3,2023
+STU04456,Computer Science,3,2023
+STU04457,Management,1,2026
+STU04458,Computer Science,5,2022
+STU04459,Computer Science,7,2025
+STU04460,Management,4,2026
+STU04461,Computer Science,2,2026
+STU04462,Commerce,3,2023
+STU04463,Management,4,2022
+STU04464,Management,8,2023
+STU04465,Commerce,1,2025
+STU04466,Computer Science,3,2022
+STU04467,Science,6,2025
+STU04468,Arts,2,2023
+STU04469,Arts,8,2025
+STU04470,Science,8,2025
+STU04471,Commerce,4,2024
+STU04472,Arts,6,2025
+STU04473,Commerce,7,2026
+STU04474,Computer Science,6,2023
+STU04475,Arts,2,2024
+STU04476,Information Technology,1,2025
+STU04477,Arts,3,2026
+STU04478,Commerce,2,2024
+STU04479,Arts,3,2023
+STU04480,Management,6,2026
+STU04481,Commerce,5,2026
+STU04482,Information Technology,2,2024
+STU04483,Arts,1,2022
+STU04484,Computer Science,2,2023
+STU04485,Commerce,4,2024
+STU04486,Commerce,7,2025
+STU04487,Management,3,2025
+STU04488,Information Technology,3,2026
+STU04489,Management,5,2022
+STU04490,Commerce,1,2024
+STU04491,Information Technology,2,2025
+STU04492,Information Technology,1,2026
+STU04493,Science,5,2022
+STU04494,Information Technology,4,2026
+STU04495,Information Technology,5,2022
+STU04496,Management,5,2022
+STU04497,Information Technology,4,2026
+STU04498,Commerce,7,2025
+STU04499,Information Technology,8,2026
+STU04500,Commerce,1,2025
+STU04501,Science,8,2025
+STU04502,Management,2,2024
+STU04503,Arts,2,2024
+STU04504,Science,5,2024
+STU04505,Computer Science,1,2023
+STU04506,Commerce,3,2026
+STU04507,Information Technology,2,2023
+STU04508,Management,4,2025
+STU04509,Information Technology,7,2025
+STU04510,Arts,8,2024
+STU04511,Information Technology,2,2025
+STU04512,Management,5,2022
+STU04513,Computer Science,4,2023
+STU04514,Arts,4,2024
+STU04515,Arts,6,2023
+STU04516,Science,8,2026
+STU04517,Commerce,4,2026
+STU04518,Computer Science,1,2025
+STU04519,Science,8,2023
+STU04520,Commerce,8,2022
+STU04521,Arts,3,2025
+STU04522,Science,5,2026
+STU04523,Management,7,2024
+STU04524,Arts,5,2026
+STU04525,Science,4,2026
+STU04526,Commerce,8,2024
+STU04527,Computer Science,7,2023
+STU04528,Computer Science,5,2022
+STU04529,Commerce,2,2025
+STU04530,Management,4,2024
+STU04531,Computer Science,6,2022
+STU04532,Computer Science,3,2022
+STU04533,Science,5,2026
+STU04534,Science,6,2023
+STU04535,Computer Science,1,2023
+STU04536,Management,5,2025
+STU04537,Computer Science,6,2023
+STU04538,Science,2,2026
+STU04539,Arts,5,2025
+STU04540,Arts,6,2023
+STU04541,Management,1,2023
+STU04542,Management,6,2026
+STU04543,Arts,3,2024
+STU04544,Management,4,2026
+STU04545,Commerce,6,2023
+STU04546,Science,1,2022
+STU04547,Management,1,2026
+STU04548,Arts,4,2023
+STU04549,Management,8,2026
+STU04550,Arts,1,2025
+STU04551,Computer Science,7,2023
+STU04552,Computer Science,1,2025
+STU04553,Computer Science,4,2022
+STU04554,Management,4,2023
+STU04555,Science,4,2023
+STU04556,Information Technology,1,2025
+STU04557,Computer Science,7,2024
+STU04558,Arts,3,2025
+STU04559,Science,7,2024
+STU04560,Management,6,2025
+STU04561,Commerce,5,2022
+STU04562,Commerce,3,2025
+STU04563,Computer Science,6,2022
+STU04564,Information Technology,8,2022
+STU04565,Arts,8,2025
+STU04566,Commerce,8,2022
+STU04567,Science,2,2025
+STU04568,Science,5,2022
+STU04569,Information Technology,4,2022
+STU04570,Information Technology,8,2026
+STU04571,Science,8,2022
+STU04572,Computer Science,7,2026
+STU04573,Commerce,2,2023
+STU04574,Arts,3,2025
+STU04575,Science,6,2026
+STU04576,Science,6,2022
+STU04577,Computer Science,3,2023
+STU04578,Information Technology,2,2024
+STU04579,Information Technology,2,2026
+STU04580,Information Technology,6,2022
+STU04581,Information Technology,4,2022
+STU04582,Arts,4,2023
+STU04583,Computer Science,7,2023
+STU04584,Science,1,2023
+STU04585,Management,7,2022
+STU04586,Management,3,2026
+STU04587,Information Technology,8,2025
+STU04588,Information Technology,8,2022
+STU04589,Management,5,2024
+STU04590,Information Technology,3,2025
+STU04591,Science,2,2025
+STU04592,Computer Science,2,2026
+STU04593,Computer Science,8,2025
+STU04594,Science,2,2025
+STU04595,Management,4,2022
+STU04596,Computer Science,4,2022
+STU04597,Arts,6,2025
+STU04598,Computer Science,7,2026
+STU04599,Arts,5,2023
+STU04600,Science,7,2025
+STU04601,Arts,5,2023
+STU04602,Arts,4,2024
+STU04603,Information Technology,2,2025
+STU04604,Science,2,2025
+STU04605,Information Technology,4,2022
+STU04606,Commerce,1,2026
+STU04607,Information Technology,3,2026
+STU04608,Commerce,4,2024
+STU04609,Arts,4,2023
+STU04610,Commerce,7,2024
+STU04611,Computer Science,8,2026
+STU04612,Information Technology,6,2024
+STU04613,Science,1,2022
+STU04614,Management,4,2022
+STU04615,Management,6,2026
+STU04616,Commerce,5,2025
+STU04617,Information Technology,4,2025
+STU04618,Management,4,2022
+STU04619,Management,4,2022
+STU04620,Arts,5,2023
+STU04621,Management,2,2023
+STU04622,Arts,5,2023
+STU04623,Science,2,2024
+STU04624,Computer Science,6,2023
+STU04625,Commerce,7,2022
+STU04626,Commerce,5,2024
+STU04627,Computer Science,4,2025
+STU04628,Information Technology,8,2025
+STU04629,Science,6,2023
+STU04630,Commerce,4,2023
+STU04631,Computer Science,1,2024
+STU04632,Information Technology,1,2022
+STU04633,Information Technology,2,2026
+STU04634,Information Technology,2,2026
+STU04635,Computer Science,6,2022
+STU04636,Science,5,2026
+STU04637,Science,8,2022
+STU04638,Commerce,5,2024
+STU04639,Management,8,2025
+STU04640,Arts,5,2023
+STU04641,Arts,3,2023
+STU04642,Computer Science,6,2022
+STU04643,Arts,4,2025
+STU04644,Computer Science,3,2022
+STU04645,Computer Science,4,2024
+STU04646,Commerce,6,2023
+STU04647,Science,4,2026
+STU04648,Computer Science,6,2026
+STU04649,Information Technology,8,2026
+STU04650,Information Technology,4,2025
+STU04651,Commerce,3,2024
+STU04652,Arts,4,2023
+STU04653,Information Technology,7,2022
+STU04654,Information Technology,2,2026
+STU04655,Computer Science,8,2023
+STU04656,Information Technology,4,2024
+STU04657,Computer Science,7,2022
+STU04658,Management,7,2023
+STU04659,Commerce,7,2025
+STU04660,Commerce,8,2024
+STU04661,Science,2,2024
+STU04662,Management,5,2023
+STU04663,Computer Science,1,2022
+STU04664,Commerce,3,2026
+STU04665,Information Technology,1,2024
+STU04666,Science,6,2023
+STU04667,Information Technology,5,2023
+STU04668,Computer Science,6,2025
+STU04669,Science,2,2024
+STU04670,Commerce,3,2023
+STU04671,Computer Science,6,2026
+STU04672,Science,7,2026
+STU04673,Information Technology,8,2022
+STU04674,Arts,1,2025
+STU04675,Science,4,2026
+STU04676,Commerce,1,2024
+STU04677,Management,7,2022
+STU04678,Management,1,2022
+STU04679,Management,7,2025
+STU04680,Computer Science,2,2026
+STU04681,Information Technology,1,2022
+STU04682,Information Technology,8,2024
+STU04683,Science,4,2024
+STU04684,Computer Science,4,2023
+STU04685,Management,6,2025
+STU04686,Science,3,2026
+STU04687,Arts,6,2023
+STU04688,Information Technology,4,2022
+STU04689,Computer Science,3,2023
+STU04690,Science,4,2023
+STU04691,Computer Science,1,2025
+STU04692,Computer Science,3,2024
+STU04693,Arts,5,2022
+STU04694,Arts,2,2023
+STU04695,Science,1,2025
+STU04696,Arts,6,2024
+STU04697,Computer Science,4,2024
+STU04698,Computer Science,2,2023
+STU04699,Information Technology,6,2023
+STU04700,Computer Science,7,2022
+STU04701,Arts,1,2022
+STU04702,Computer Science,2,2022
+STU04703,Management,3,2025
+STU04704,Arts,6,2022
+STU04705,Science,1,2024
+STU04706,Information Technology,7,2026
+STU04707,Commerce,3,2025
+STU04708,Management,2,2024
+STU04709,Science,7,2022
+STU04710,Commerce,1,2024
+STU04711,Information Technology,2,2026
+STU04712,Science,8,2023
+STU04713,Arts,5,2026
+STU04714,Commerce,4,2025
+STU04715,Computer Science,6,2023
+STU04716,Management,6,2022
+STU04717,Arts,5,2022
+STU04718,Arts,1,2023
+STU04719,Commerce,5,2023
+STU04720,Computer Science,3,2025
+STU04721,Management,7,2024
+STU04722,Science,5,2024
+STU04723,Arts,1,2025
+STU04724,Computer Science,8,2025
+STU04725,Information Technology,3,2025
+STU04726,Commerce,3,2026
+STU04727,Computer Science,8,2023
+STU04728,Arts,7,2026
+STU04729,Computer Science,7,2024
+STU04730,Management,6,2022
+STU04731,Arts,8,2022
+STU04732,Science,1,2022
+STU04733,Science,5,2026
+STU04734,Information Technology,3,2022
+STU04735,Science,4,2026
+STU04736,Commerce,2,2025
+STU04737,Computer Science,2,2024
+STU04738,Commerce,4,2026
+STU04739,Commerce,8,2026
+STU04740,Management,6,2026
+STU04741,Information Technology,3,2024
+STU04742,Commerce,4,2023
+STU04743,Commerce,5,2022
+STU04744,Information Technology,2,2026
+STU04745,Science,5,2026
+STU04746,Information Technology,6,2024
+STU04747,Science,2,2022
+STU04748,Information Technology,5,2026
+STU04749,Arts,6,2023
+STU04750,Commerce,5,2024
+STU04751,Computer Science,3,2025
+STU04752,Computer Science,5,2022
+STU04753,Science,7,2022
+STU04754,Arts,2,2022
+STU04755,Information Technology,5,2026
+STU04756,Management,6,2026
+STU04757,Management,3,2024
+STU04758,Computer Science,4,2024
+STU04759,Commerce,8,2024
+STU04760,Science,3,2023
+STU04761,Arts,5,2024
+STU04762,Arts,2,2023
+STU04763,Computer Science,8,2025
+STU04764,Information Technology,5,2023
+STU04765,Commerce,7,2025
+STU04766,Computer Science,5,2026
+STU04767,Management,3,2023
+STU04768,Computer Science,3,2022
+STU04769,Computer Science,6,2024
+STU04770,Computer Science,7,2022
+STU04771,Information Technology,2,2023
+STU04772,Science,7,2025
+STU04773,Information Technology,7,2024
+STU04774,Arts,1,2024
+STU04775,Information Technology,1,2025
+STU04776,Computer Science,6,2022
+STU04777,Commerce,7,2024
+STU04778,Science,4,2022
+STU04779,Computer Science,6,2024
+STU04780,Computer Science,8,2023
+STU04781,Arts,3,2026
+STU04782,Management,2,2023
+STU04783,Commerce,8,2023
+STU04784,Science,3,2022
+STU04785,Arts,4,2022
+STU04786,Commerce,4,2023
+STU04787,Management,5,2023
+STU04788,Computer Science,3,2025
+STU04789,Information Technology,6,2026
+STU04790,Management,6,2026
+STU04791,Information Technology,2,2026
+STU04792,Arts,4,2026
+STU04793,Arts,1,2024
+STU04794,Information Technology,2,2023
+STU04795,Commerce,8,2025
+STU04796,Information Technology,5,2023
+STU04797,Management,5,2025
+STU04798,Computer Science,8,2026
+STU04799,Commerce,6,2022
+STU04800,Management,7,2025
+STU04801,Management,6,2026
+STU04802,Management,4,2024
+STU04803,Information Technology,6,2023
+STU04804,Science,3,2023
+STU04805,Science,8,2022
+STU04806,Science,2,2023
+STU04807,Commerce,8,2025
+STU04808,Arts,8,2024
+STU04809,Commerce,2,2023
+STU04810,Science,6,2024
+STU04811,Information Technology,8,2026
+STU04812,Information Technology,5,2022
+STU04813,Management,3,2022
+STU04814,Management,8,2026
+STU04815,Science,5,2025
+STU04816,Information Technology,1,2024
+STU04817,Arts,2,2026
+STU04818,Information Technology,6,2024
+STU04819,Management,4,2024
+STU04820,Arts,2,2023
+STU04821,Management,7,2026
+STU04822,Science,1,2025
+STU04823,Arts,2,2023
+STU04824,Arts,4,2025
+STU04825,Commerce,1,2025
+STU04826,Commerce,4,2022
+STU04827,Information Technology,8,2022
+STU04828,Management,8,2024
+STU04829,Arts,7,2025
+STU04830,Commerce,3,2025
+STU04831,Commerce,1,2023
+STU04832,Computer Science,7,2026
+STU04833,Commerce,3,2024
+STU04834,Information Technology,6,2023
+STU04835,Arts,1,2022
+STU04836,Management,6,2026
+STU04837,Computer Science,5,2025
+STU04838,Computer Science,8,2024
+STU04839,Arts,1,2023
+STU04840,Arts,4,2022
+STU04841,Science,8,2022
+STU04842,Computer Science,4,2022
+STU04843,Computer Science,6,2024
+STU04844,Information Technology,2,2022
+STU04845,Science,6,2022
+STU04846,Science,3,2023
+STU04847,Arts,5,2025
+STU04848,Computer Science,8,2024
+STU04849,Computer Science,6,2022
+STU04850,Arts,4,2025
+STU04851,Arts,2,2024
+STU04852,Science,3,2022
+STU04853,Computer Science,7,2025
+STU04854,Computer Science,2,2026
+STU04855,Computer Science,6,2024
+STU04856,Science,4,2022
+STU04857,Arts,3,2023
+STU04858,Management,6,2024
+STU04859,Information Technology,3,2026
+STU04860,Science,3,2026
+STU04861,Computer Science,5,2026
+STU04862,Science,7,2026
+STU04863,Arts,7,2024
+STU04864,Science,6,2025
+STU04865,Arts,6,2025
+STU04866,Management,7,2025
+STU04867,Commerce,3,2025
+STU04868,Information Technology,3,2022
+STU04869,Arts,4,2026
+STU04870,Science,6,2022
+STU04871,Information Technology,6,2024
+STU04872,Arts,2,2024
+STU04873,Computer Science,7,2026
+STU04874,Management,3,2022
+STU04875,Information Technology,8,2024
+STU04876,Management,6,2023
+STU04877,Commerce,8,2022
+STU04878,Commerce,6,2023
+STU04879,Science,5,2024
+STU04880,Science,2,2026
+STU04881,Commerce,4,2023
+STU04882,Arts,7,2026
+STU04883,Commerce,4,2025
+STU04884,Computer Science,1,2026
+STU04885,Computer Science,2,2026
+STU04886,Information Technology,5,2025
+STU04887,Science,6,2025
+STU04888,Management,8,2022
+STU04889,Commerce,8,2025
+STU04890,Commerce,5,2022
+STU04891,Arts,5,2025
+STU04892,Management,7,2025
+STU04893,Computer Science,1,2025
+STU04894,Computer Science,5,2025
+STU04895,Commerce,4,2023
+STU04896,Commerce,7,2023
+STU04897,Arts,7,2024
+STU04898,Management,6,2024
+STU04899,Science,6,2023
+STU04900,Management,6,2024
+STU04901,Commerce,5,2024
+STU04902,Management,2,2023
+STU04903,Management,3,2025
+STU04904,Science,6,2023
+STU04905,Information Technology,5,2023
+STU04906,Management,2,2024
+STU04907,Information Technology,8,2022
+STU04908,Science,8,2025
+STU04909,Science,6,2025
+STU04910,Management,2,2026
+STU04911,Arts,8,2023
+STU04912,Management,2,2024
+STU04913,Computer Science,4,2024
+STU04914,Management,7,2025
+STU04915,Science,5,2025
+STU04916,Computer Science,2,2026
+STU04917,Computer Science,1,2026
+STU04918,Information Technology,3,2022
+STU04919,Arts,6,2023
+STU04920,Management,6,2025
+STU04921,Arts,2,2024
+STU04922,Arts,2,2024
+STU04923,Management,6,2022
+STU04924,Science,2,2024
+STU04925,Information Technology,1,2025
+STU04926,Computer Science,4,2022
+STU04927,Commerce,5,2024
+STU04928,Management,2,2026
+STU04929,Information Technology,2,2024
+STU04930,Information Technology,2,2026
+STU04931,Computer Science,3,2023
+STU04932,Science,1,2022
+STU04933,Arts,1,2025
+STU04934,Science,3,2023
+STU04935,Commerce,1,2022
+STU04936,Management,3,2022
+STU04937,Arts,5,2026
+STU04938,Management,1,2025
+STU04939,Information Technology,5,2023
+STU04940,Commerce,5,2024
+STU04941,Science,5,2023
+STU04942,Commerce,6,2022
+STU04943,Arts,7,2026
+STU04944,Arts,1,2026
+STU04945,Computer Science,2,2023
+STU04946,Science,3,2023
+STU04947,Commerce,6,2026
+STU04948,Management,7,2024
+STU04949,Information Technology,8,2023
+STU04950,Commerce,5,2023
+STU04951,Information Technology,4,2024
+STU04952,Computer Science,4,2024
+STU04953,Science,1,2022
+STU04954,Computer Science,4,2024
+STU04955,Commerce,5,2024
+STU04956,Information Technology,2,2023
+STU04957,Computer Science,7,2023
+STU04958,Commerce,7,2024
+STU04959,Arts,3,2023
+STU04960,Arts,8,2026
+STU04961,Commerce,1,2024
+STU04962,Management,8,2024
+STU04963,Arts,7,2023
+STU04964,Information Technology,2,2026
+STU04965,Arts,6,2022
+STU04966,Computer Science,3,2024
+STU04967,Information Technology,7,2022
+STU04968,Commerce,2,2025
+STU04969,Computer Science,2,2023
+STU04970,Science,3,2023
+STU04971,Arts,2,2022
+STU04972,Commerce,3,2025
+STU04973,Arts,5,2023
+STU04974,Science,6,2023
+STU04975,Science,5,2026
+STU04976,Science,2,2022
+STU04977,Management,2,2024
+STU04978,Computer Science,8,2022
+STU04979,Arts,3,2022
+STU04980,Management,1,2022
+STU04981,Arts,4,2022
+STU04982,Arts,1,2026
+STU04983,Information Technology,3,2024
+STU04984,Commerce,7,2026
+STU04985,Information Technology,3,2023
+STU04986,Computer Science,6,2025
+STU04987,Arts,4,2022
+STU04988,Arts,3,2022
+STU04989,Arts,6,2022
+STU04990,Arts,5,2026
+STU04991,Management,3,2025
+STU04992,Management,2,2025
+STU04993,Arts,8,2026
+STU04994,Management,2,2023
+STU04995,Management,8,2025
+STU04996,Information Technology,4,2024
+STU04997,Science,8,2024
+STU04998,Science,3,2025
+STU04999,Science,5,2024
+STU05000,Commerce,5,2022
